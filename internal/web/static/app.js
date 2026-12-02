@@ -65,8 +65,8 @@
       tr.appendChild(pyTd);
 
       var cveTd = document.createElement("td");
-      var cveLabel = g.cve_scanned ? (g.cve_passed ? "PASS (0 CRIT/KEV)" : "FAIL (" + String(g.blocking_count || 0) + ")") : "NOT SCANNED";
-      cveTd.appendChild(badgeSpan(cveLabel, !g.cve_scanned || Boolean(g.cve_passed)));
+      var cveLabel = g.cve_scanned ? (g.cve_passed ? "PASS (0 CRIT/KEV)" : "FAIL (" + String(g.blocking_count || 0) + ")") : "FAIL (UNSCANNED)";
+      cveTd.appendChild(badgeSpan(cveLabel, Boolean(g.cve_scanned && g.cve_passed)));
       tr.appendChild(cveTd);
 
       tr.appendChild(textCell(String(b.open_count || 0) + " / " + String(b.done_count || 0)));

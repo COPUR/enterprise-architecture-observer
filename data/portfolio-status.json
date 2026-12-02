@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02T04:25:06Z",
+  "generated_at": "2026-12-02T06:31:36Z",
   "total_repos": 34,
-  "zero_python_required": 22,
+  "zero_python_required": 24,
   "zero_python_passed": 22,
   "gitignore_passed": 33,
   "cve_scanned_count": 34,
@@ -49,7 +49,7 @@
     "Preliminary / A / B / C / D": 1,
     "Preliminary / G / H (Portfolio)": 1
   },
-  "strategy_markdown": "# COPUR Enterprise Architecture Strategy \u0026 Portfolio Status\n\n- **Generated:** `2026-12-02T04:25:06Z`\n- **Tracked Repositories:** 34\n- **Zero-Python Conformance (ADR-0021):** 22 / 22 PASS\n- **Container CVE Gate (CRITICAL / KEV):** 34 / 34 PASS\n- **Gitignore Artifact Guardrails:** 33 / 34 PASS\n- **Backlog Progress:** 163 done, 89 open\n\n## TOGAF ADM \u0026 BDAT Domain Portfolio\n\n| Repository | Domain | ADM Phase | BDAT | Target Stack | Zero-Python | CVE Gate | Backlog (Open/Done) |\n|---|---|---|---|---|---|---|---|\n| AgentiveArchitectureFW_v3 | FinTech / Banking | Phase B / C / D (Agentic Core) | B+D+A+T | Java 21+ / Spring + Temporal | N/A | PASS (0 CRIT, 6 HIGH) | 6 / 19 |\n| COPUR-portfolio | EA Strategy | Preliminary / A (Vision \u0026 SSOT) | Business + Data | Markdown + TOGAF ADM | N/A | PASS (0 CRIT, 0 HIGH) | 0 / 0 |\n| EV_PNC_docs | EV Plug\u0026Charge | Preliminary / A / B / C / D | B+D+A+T | Go 1.27 | PASS (0) | PASS (0 CRIT, 0 HIGH) | 1 / 5 |\n| EV_PNC_hub-contracts | EV Plug\u0026Charge | Phase C (Data / Contracts) | Data + Application | Go 1.27 + YAML Pins | PASS (0) | PASS (0 CRIT, 0 HIGH) | 3 / 7 |\n| EV_PNC_hub-gateway | EV Plug\u0026Charge | Phase C (Gateway) | Application | Java 26 + Gradle | PASS (0) | PASS (0 CRIT, 0 HIGH) | 3 / 8 |\n| EV_PNC_infra | EV Plug\u0026Charge | Phase D (Cloud Infra) | Technology | Go 1.27 + IaC | PASS (0) | PASS (0 CRIT, 0 HIGH) | 2 / 4 |\n| EV_PNC_infra-modules | EV Plug\u0026Charge | Phase D / G (DevSecOps) | Technology | Go 1.27 + Terraform/Helm | PASS (0) | PASS (0 CRIT, 0 HIGH) | 3 / 9 |\n| EV_PNC_invoicing | EV Plug\u0026Charge | Phase C (Billing) | Business + Data | Java 26 + Gradle | PASS (0) | PASS (0 CRIT, 0 HIGH) | 2 / 2 |\n| EV_PNC_loyalty | EV Plug\u0026Charge | Phase C (Loyalty) | Application + Data | Java 26 + Gradle | PASS (0) | PASS (0 CRIT, 0 HIGH) | 2 / 2 |\n| EV_PNC_ocpi-emsp | EV Plug\u0026Charge | Phase C (eMSP Core) | Application | Java 26 + Gradle | PASS (0) | PASS (0 CRIT, 0 HIGH) | 5 / 0 |\n| EV_PNC_ocpi-model | EV Plug\u0026Charge | Phase C (Data / Canonical) | Data + Application | Go 1.27 + Java 26 | PASS (0) | PASS (0 CRIT, 0 HIGH) | 3 / 8 |\n| EV_PNC_payments | EV Plug\u0026Charge | Phase C / G (Payments) | Business + App + Data | Java 26 + Gradle | PASS (0) | PASS (0 CRIT, 0 HIGH) | 2 / 2 |\n| EV_PNC_pilot-analytics | EV Plug\u0026Charge | Phase C / G (Analytics) | Data + Application | Java 26 + Spring Boot 4.1 | PASS (0) | PASS (0 CRIT, 0 HIGH) | 3 / 9 |\n| EV_PNC_planner | EV Plug\u0026Charge | Phase C (Routing) | Application | Go 1.27 | PASS (0) | PASS (0 CRIT, 0 HIGH) | 2 / 2 |\n| EV_PNC_simulator | EV Plug\u0026Charge | Phase D / G (Test Verification) | Application + Tech | Go 1.27 + Distroless | PASS (0) | PASS (0 CRIT, 0 HIGH) | 3 / 9 |\n| EV_PNC_telemetry | EV Plug\u0026Charge | Phase C / D (Telemetry) | Data + Tech | Go 1.27 | PASS (0) | PASS (0 CRIT, 0 HIGH) | 4 / 8 |\n| EV_PnC_Consent_contracts | Consent Governance | Phase C (Avro Contracts) | Data + Application | Java 26 + Avro 1.12 | PASS (0) | PASS (0 CRIT, 0 HIGH) | 3 / 7 |\n| EV_PnC_Consent_decision | Consent Governance | Phase C (PDP Engine) | Application | Java 26 + Gradle | PASS (0) | PASS (0 CRIT, 0 HIGH) | 3 / 7 |\n| EV_PnC_Consent_docs | Consent Governance | Phase A / B (Governance) | Business + Data | Go 1.27 | PASS (0) | PASS (0 CRIT, 0 HIGH) | 2 / 4 |\n| EV_PnC_Consent_infra | Consent Governance | Phase D (Consent Infra) | Technology | Go 1.27 + IaC | PASS (0) | PASS (0 CRIT, 0 HIGH) | 2 / 2 |\n| EV_PnC_Consent_registry | Consent Governance | Phase C (Registry) | Data + Application | Java 26 + Gradle | PASS (0) | PASS (0 CRIT, 0 HIGH) | 4 / 6 |\n| EV_PnC_Consent_testkit | Consent Governance | Phase G (Conformance) | Technology | Java 26 + Gradle | PASS (0) | PASS (0 CRIT, 0 HIGH) | 3 / 8 |\n| OPF-Agentive-Platform | Open Finance (OPF) | Phase B / C / D | B+D+A+T | Java + Spring + Temporal + Kafka | N/A | PASS (0 CRIT, 58 HIGH) | 5 / 12 |\n| OPF-Agentive-Platform-V3 | Open Finance (OPF) | Phase B / C / D | B+D+A+T | Java + Spring + Temporal + Kafka | N/A | PASS (0 CRIT, 58 HIGH) | 8 / 9 |\n| OPF_Agentive_Platform_V4 | Open Finance (OPF) | Phase B / C / D | B+D+A+T | Java + Spring + Temporal + Kafka | N/A | PASS (0 CRIT, 58 HIGH) | 13 / 10 |\n| cvedetector | DevSecOps Governance | Phase G / H (Security Gate) | Technology | Go 1.27 + NVD/OSV/KEV | PASS (0) | PASS (0 CRIT, 0 HIGH) | 0 / 0 |\n| daily-ev-news-agent | News \u0026 Intelligence | Phase C / D (Agentic Pipeline) | Data + Application | Node.js 24 TS + Mongo 8.2.4 + Redis 8.4 | N/A | PASS (0 CRIT, 161 HIGH) | 0 / 0 |\n| daily-ev-news-serverless-go | News \u0026 Intelligence | Phase D (Serverless) | Application + Tech | Go 1.27 + AWS Lambda | N/A | PASS (0 CRIT, 0 HIGH) | 0 / 0 |\n| daily-news-agent | News \u0026 Intelligence | Phase C / D | Application | Node.js 24 TS + Prisma | N/A | PASS (0 CRIT, 0 HIGH) | 0 / 0 |\n| dashboard-service | News \u0026 Intelligence | Phase C (Dashboard UI) | Application | Node.js 24 TS + Vite | N/A | PASS (0 CRIT, 0 HIGH) | 0 / 0 |\n| demo-camunda-k8s | Banking BPM | Phase D (K8s Camunda) | Application + Tech | Java 26 + K8s | N/A | PASS (0 CRIT, 27 HIGH) | 0 / 0 |\n| enterprise-architecture-observer | EA Observability | Preliminary / G / H (Portfolio) | B+D+A+T | Go 1.27 + Distroless | PASS (0) | PASS (0 CRIT, 0 HIGH) | 2 / 4 |\n| enterprise-loan-management-system | Enterprise Banking | Phase C / D / E (Microservices) | B+D+A+T | Java + Gradle + K8s | N/A | PASS (0 CRIT, 94 HIGH) | 0 / 0 |\n| neo-fintechbankx-bpo-process-orchestration | Banking BPO | Phase B / C (BPM) | Business + App | Camunda 8 + Spring + K8s | N/A | PASS (0 CRIT, 27 HIGH) | 0 / 0 |\n",
+  "strategy_markdown": "# COPUR Enterprise Architecture Strategy \u0026 Portfolio Status\n\n- **Generated:** `2026-12-02T06:31:36Z`\n- **Tracked Repositories:** 34\n- **Zero-Python Conformance (ADR-0021):** 22 / 24 PASS\n- **Container CVE Gate (Fail-Closed CRITICAL / KEV):** 34 / 34 PASS (`34` scanned)\n- **Gitignore Artifact Guardrails:** 33 / 34 PASS\n- **Backlog Progress:** 163 done, 89 open\n\n## TOGAF ADM \u0026 BDAT Domain Portfolio\n\n| Repository | Domain | ADM Phase | BDAT | Target Stack | Zero-Python | CVE Gate | Backlog (Open/Done) |\n|---|---|---|---|---|---|---|---|\n| AgentiveArchitectureFW_v3 | FinTech / Banking | Phase B / C / D (Agentic Core) | B+D+A+T | Java 21+ / Spring + Temporal | N/A | PASS (0 CRIT, 6 HIGH) | 6 / 19 |\n| COPUR-portfolio | EA Strategy | Preliminary / A (Vision \u0026 SSOT) | Business + Data | Go 1.27 Port / ADR-0024 Pending | FAIL (7) | PASS (0 CRIT, 0 HIGH) | 0 / 0 |\n| EV_PNC_docs | EV Plug\u0026Charge | Preliminary / A / B / C / D | B+D+A+T | Go 1.27 | PASS (0) | PASS (0 CRIT, 0 HIGH) | 1 / 5 |\n| EV_PNC_hub-contracts | EV Plug\u0026Charge | Phase C (Data / Contracts) | Data + Application | Go 1.27 + YAML Pins | PASS (0) | PASS (0 CRIT, 0 HIGH) | 3 / 7 |\n| EV_PNC_hub-gateway | EV Plug\u0026Charge | Phase C (Gateway) | Application | Java 26 + Gradle | PASS (0) | PASS (0 CRIT, 0 HIGH) | 3 / 8 |\n| EV_PNC_infra | EV Plug\u0026Charge | Phase D (Cloud Infra) | Technology | Go 1.27 + IaC | PASS (0) | PASS (0 CRIT, 0 HIGH) | 2 / 4 |\n| EV_PNC_infra-modules | EV Plug\u0026Charge | Phase D / G (DevSecOps) | Technology | Go 1.27 + Terraform/Helm | PASS (0) | PASS (0 CRIT, 0 HIGH) | 3 / 9 |\n| EV_PNC_invoicing | EV Plug\u0026Charge | Phase C (Billing) | Business + Data | Java 26 + Gradle | PASS (0) | PASS (0 CRIT, 0 HIGH) | 2 / 2 |\n| EV_PNC_loyalty | EV Plug\u0026Charge | Phase C (Loyalty) | Application + Data | Java 26 + Gradle | PASS (0) | PASS (0 CRIT, 0 HIGH) | 2 / 2 |\n| EV_PNC_ocpi-emsp | EV Plug\u0026Charge | Phase C (eMSP Core) | Application | Java 26 + Gradle | PASS (0) | PASS (0 CRIT, 0 HIGH) | 5 / 0 |\n| EV_PNC_ocpi-model | EV Plug\u0026Charge | Phase C (Data / Canonical) | Data + Application | Go 1.27 + Java 26 | PASS (0) | PASS (0 CRIT, 0 HIGH) | 3 / 8 |\n| EV_PNC_payments | EV Plug\u0026Charge | Phase C / G (Payments) | Business + App + Data | Java 26 + Gradle | PASS (0) | PASS (0 CRIT, 0 HIGH) | 2 / 2 |\n| EV_PNC_pilot-analytics | EV Plug\u0026Charge | Phase C / G (Analytics) | Data + Application | Java 26 + Spring Boot 4.1 | PASS (0) | PASS (0 CRIT, 0 HIGH) | 3 / 9 |\n| EV_PNC_planner | EV Plug\u0026Charge | Phase C (Routing) | Application | Go 1.27 | PASS (0) | PASS (0 CRIT, 0 HIGH) | 2 / 2 |\n| EV_PNC_simulator | EV Plug\u0026Charge | Phase D / G (Test Verification) | Application + Tech | Go 1.27 + Distroless | PASS (0) | PASS (0 CRIT, 0 HIGH) | 3 / 9 |\n| EV_PNC_telemetry | EV Plug\u0026Charge | Phase C / D (Telemetry) | Data + Tech | Go 1.27 | PASS (0) | PASS (0 CRIT, 0 HIGH) | 4 / 8 |\n| EV_PnC_Consent_contracts | Consent Governance | Phase C (Avro Contracts) | Data + Application | Java 26 + Avro 1.12 | PASS (0) | PASS (0 CRIT, 0 HIGH) | 3 / 7 |\n| EV_PnC_Consent_decision | Consent Governance | Phase C (PDP Engine) | Application | Java 26 + Gradle | PASS (0) | PASS (0 CRIT, 0 HIGH) | 3 / 7 |\n| EV_PnC_Consent_docs | Consent Governance | Phase A / B (Governance) | Business + Data | Go 1.27 | PASS (0) | PASS (0 CRIT, 0 HIGH) | 2 / 4 |\n| EV_PnC_Consent_infra | Consent Governance | Phase D (Consent Infra) | Technology | Go 1.27 + IaC | PASS (0) | PASS (0 CRIT, 0 HIGH) | 2 / 2 |\n| EV_PnC_Consent_registry | Consent Governance | Phase C (Registry) | Data + Application | Java 26 + Gradle | PASS (0) | PASS (0 CRIT, 0 HIGH) | 4 / 6 |\n| EV_PnC_Consent_testkit | Consent Governance | Phase G (Conformance) | Technology | Java 26 + Gradle | PASS (0) | PASS (0 CRIT, 0 HIGH) | 3 / 8 |\n| OPF-Agentive-Platform | Open Finance (OPF) | Phase B / C / D | B+D+A+T | Java + Spring + Temporal + Kafka | N/A | PASS (0 CRIT, 12 HIGH) | 5 / 12 |\n| OPF-Agentive-Platform-V3 | Open Finance (OPF) | Phase B / C / D | B+D+A+T | Java + Spring + Temporal + Kafka | N/A | PASS (0 CRIT, 12 HIGH) | 8 / 9 |\n| OPF_Agentive_Platform_V4 | Open Finance (OPF) | Phase B / C / D | B+D+A+T | Java + Spring + Temporal + Kafka | N/A | PASS (0 CRIT, 58 HIGH) | 13 / 10 |\n| cvedetector | DevSecOps Governance | Phase G / H (Security Gate) | Technology | Go 1.27 + NVD/OSV/KEV | PASS (0) | PASS (0 CRIT, 0 HIGH) | 0 / 0 |\n| daily-ev-news-agent | News \u0026 Intelligence | Phase C / D (Agentic Pipeline) | Data + Application | Node.js 24 TS + Mongo 8.0.37 + Redis 8.4 | N/A | PASS (0 CRIT, 23 HIGH) | 0 / 0 |\n| daily-ev-news-serverless-go | News \u0026 Intelligence | Phase D (Serverless) | Application + Tech | Go 1.27 + AWS Lambda | FAIL (7) | PASS (0 CRIT, 0 HIGH) | 0 / 0 |\n| daily-news-agent | News \u0026 Intelligence | Phase C / D | Application | Node.js 24 TS + Prisma | N/A | PASS (0 CRIT, 0 HIGH) | 0 / 0 |\n| dashboard-service | News \u0026 Intelligence | Phase C (Dashboard UI) | Application | Node.js 24 TS + Vite | N/A | PASS (0 CRIT, 0 HIGH) | 0 / 0 |\n| demo-camunda-k8s | Banking BPM | Phase D (K8s Camunda) | Application + Tech | Java 26 + K8s | N/A | PASS (0 CRIT, 27 HIGH) | 0 / 0 |\n| enterprise-architecture-observer | EA Observability | Preliminary / G / H (Portfolio) | B+D+A+T | Go 1.27 + Distroless | PASS (0) | PASS (0 CRIT, 0 HIGH) | 2 / 4 |\n| enterprise-loan-management-system | Enterprise Banking | Phase C / D / E (Microservices) | B+D+A+T | Java + Gradle + K8s | N/A | PASS (0 CRIT, 94 HIGH) | 0 / 0 |\n| neo-fintechbankx-bpo-process-orchestration | Banking BPO | Phase B / C (BPM) | Business + App | Camunda 8 + Spring + K8s | N/A | PASS (0 CRIT, 27 HIGH) | 0 / 0 |\n",
   "repos": [
     {
       "profile": {
@@ -67,7 +67,7 @@
       },
       "backlog": {
         "repo_name": "AgentiveArchitectureFW_v3",
-        "repo_path": "/Users/alicopur/.cache/zp-AgentiveArchitectureFW_v3",
+        "repo_path": "/Users/alicopur/.cache/ea-work/AgentiveArchitectureFW_v3",
         "files": [
           "BACKLOG.md",
           "TODO.md"
@@ -248,16 +248,17 @@
         "domain": "EA Strategy",
         "adm_phase": "Preliminary / A (Vision \u0026 SSOT)",
         "bdat_layer": "Business + Data",
-        "target_stack": "Markdown + TOGAF ADM",
+        "target_stack": "Go 1.27 Port / ADR-0024 Pending",
         "category": "governance",
-        "zero_python_required": false,
+        "zero_python_required": true,
         "guardrails": [
-          "Portfolio SSOT"
+          "Portfolio SSOT",
+          "ADR-0024 Decision Pending"
         ]
       },
       "backlog": {
         "repo_name": "COPUR-portfolio",
-        "repo_path": "/Users/alicopur/Documents/GitHub/COPUR-portfolio",
+        "repo_path": "/Users/alicopur/.cache/ea-work/COPUR-portfolio",
         "files": [
           "BACKLOG.md"
         ],
@@ -267,7 +268,7 @@
       "guardrails": {
         "repo_name": "COPUR-portfolio",
         "python_files": 7,
-        "zero_python_ok": true,
+        "zero_python_ok": false,
         "gitignore_guardrail": true,
         "cve_scanned": true,
         "cve_passed": true,
@@ -275,7 +276,10 @@
         "critical_count": 0,
         "high_count": 0,
         "kev_count": 0,
-        "blocking_count": 0
+        "blocking_count": 0,
+        "notes": [
+          "Zero-Python violation: .py files remain"
+        ]
       },
       "local_found": true
     },
@@ -295,7 +299,7 @@
       },
       "backlog": {
         "repo_name": "EV_PNC_docs",
-        "repo_path": "/Users/alicopur/.cache/zp-EV_PNC_docs",
+        "repo_path": "/Users/alicopur/.cache/ea-work/EV_PNC_docs",
         "files": [
           "BACKLOG.md",
           "TODO.md"
@@ -372,7 +376,7 @@
       },
       "backlog": {
         "repo_name": "EV_PNC_hub-contracts",
-        "repo_path": "/Users/alicopur/.cache/zp-EV_PNC_hub-contracts",
+        "repo_path": "/Users/alicopur/.cache/ea-work/EV_PNC_hub-contracts",
         "files": [
           "BACKLOG.md",
           "TODO.md"
@@ -473,7 +477,7 @@
       },
       "backlog": {
         "repo_name": "EV_PNC_hub-gateway",
-        "repo_path": "/Users/alicopur/.cache/zp-EV_PNC_hub-gateway",
+        "repo_path": "/Users/alicopur/.cache/ea-work/EV_PNC_hub-gateway",
         "files": [
           "BACKLOG.md",
           "TODO.md"
@@ -580,7 +584,7 @@
       },
       "backlog": {
         "repo_name": "EV_PNC_infra",
-        "repo_path": "/Users/alicopur/.cache/zp-EV_PNC_infra",
+        "repo_path": "/Users/alicopur/.cache/ea-work/EV_PNC_infra",
         "files": [
           "BACKLOG.md",
           "TODO.md"
@@ -657,7 +661,7 @@
       },
       "backlog": {
         "repo_name": "EV_PNC_infra-modules",
-        "repo_path": "/Users/alicopur/.cache/zp-EV_PNC_infra-modules",
+        "repo_path": "/Users/alicopur/.cache/ea-work/EV_PNC_infra-modules",
         "files": [
           "BACKLOG.md",
           "TODO.md"
@@ -770,7 +774,7 @@
       },
       "backlog": {
         "repo_name": "EV_PNC_invoicing",
-        "repo_path": "/Users/alicopur/.cache/zp-EV_PNC_invoicing",
+        "repo_path": "/Users/alicopur/.cache/ea-work/EV_PNC_invoicing",
         "files": [
           "BACKLOG.md",
           "TODO.md"
@@ -835,7 +839,7 @@
       },
       "backlog": {
         "repo_name": "EV_PNC_loyalty",
-        "repo_path": "/Users/alicopur/.cache/zp-EV_PNC_loyalty",
+        "repo_path": "/Users/alicopur/.cache/ea-work/EV_PNC_loyalty",
         "files": [
           "BACKLOG.md",
           "TODO.md"
@@ -900,7 +904,7 @@
       },
       "backlog": {
         "repo_name": "EV_PNC_ocpi-emsp",
-        "repo_path": "/Users/alicopur/.cache/zp-EV_PNC_ocpi-emsp",
+        "repo_path": "/Users/alicopur/.cache/ea-work/EV_PNC_ocpi-emsp",
         "files": [
           "BACKLOG.md",
           "TODO.md"
@@ -971,7 +975,7 @@
       },
       "backlog": {
         "repo_name": "EV_PNC_ocpi-model",
-        "repo_path": "/Users/alicopur/.cache/zp-EV_PNC_ocpi-model",
+        "repo_path": "/Users/alicopur/.cache/ea-work/EV_PNC_ocpi-model",
         "files": [
           "BACKLOG.md",
           "TODO.md"
@@ -1078,7 +1082,7 @@
       },
       "backlog": {
         "repo_name": "EV_PNC_payments",
-        "repo_path": "/Users/alicopur/.cache/zp-EV_PNC_payments",
+        "repo_path": "/Users/alicopur/.cache/ea-work/EV_PNC_payments",
         "files": [
           "BACKLOG.md",
           "TODO.md"
@@ -1143,7 +1147,7 @@
       },
       "backlog": {
         "repo_name": "EV_PNC_pilot-analytics",
-        "repo_path": "/Users/alicopur/.cache/zp-EV_PNC_pilot-analytics",
+        "repo_path": "/Users/alicopur/.cache/ea-work/EV_PNC_pilot-analytics",
         "files": [
           "BACKLOG.md",
           "TODO.md"
@@ -1256,7 +1260,7 @@
       },
       "backlog": {
         "repo_name": "EV_PNC_planner",
-        "repo_path": "/Users/alicopur/.cache/zp-EV_PNC_planner",
+        "repo_path": "/Users/alicopur/.cache/ea-work/EV_PNC_planner",
         "files": [
           "BACKLOG.md",
           "TODO.md"
@@ -1321,7 +1325,7 @@
       },
       "backlog": {
         "repo_name": "EV_PNC_simulator",
-        "repo_path": "/Users/alicopur/.cache/zp-EV_PNC_simulator",
+        "repo_path": "/Users/alicopur/.cache/ea-work/EV_PNC_simulator",
         "files": [
           "BACKLOG.md",
           "TODO.md"
@@ -1434,7 +1438,7 @@
       },
       "backlog": {
         "repo_name": "EV_PNC_telemetry",
-        "repo_path": "/Users/alicopur/.cache/zp-EV_PNC_telemetry",
+        "repo_path": "/Users/alicopur/.cache/ea-work/EV_PNC_telemetry",
         "files": [
           "BACKLOG.md",
           "TODO.md"
@@ -1547,7 +1551,7 @@
       },
       "backlog": {
         "repo_name": "EV_PnC_Consent_contracts",
-        "repo_path": "/Users/alicopur/.cache/zp-EV_PnC_Consent_contracts",
+        "repo_path": "/Users/alicopur/.cache/ea-work/EV_PnC_Consent_contracts",
         "files": [
           "BACKLOG.md",
           "TODO.md"
@@ -1648,7 +1652,7 @@
       },
       "backlog": {
         "repo_name": "EV_PnC_Consent_decision",
-        "repo_path": "/Users/alicopur/.cache/zp-EV_PnC_Consent_decision",
+        "repo_path": "/Users/alicopur/.cache/ea-work/EV_PnC_Consent_decision",
         "files": [
           "BACKLOG.md",
           "TODO.md"
@@ -1749,7 +1753,7 @@
       },
       "backlog": {
         "repo_name": "EV_PnC_Consent_docs",
-        "repo_path": "/Users/alicopur/.cache/zp-EV_PnC_Consent_docs",
+        "repo_path": "/Users/alicopur/.cache/ea-work/EV_PnC_Consent_docs",
         "files": [
           "BACKLOG.md",
           "TODO.md"
@@ -1826,7 +1830,7 @@
       },
       "backlog": {
         "repo_name": "EV_PnC_Consent_infra",
-        "repo_path": "/Users/alicopur/.cache/zp-EV_PnC_Consent_infra",
+        "repo_path": "/Users/alicopur/.cache/ea-work/EV_PnC_Consent_infra",
         "files": [
           "BACKLOG.md",
           "TODO.md"
@@ -1891,7 +1895,7 @@
       },
       "backlog": {
         "repo_name": "EV_PnC_Consent_registry",
-        "repo_path": "/Users/alicopur/.cache/zp-EV_PnC_Consent_registry",
+        "repo_path": "/Users/alicopur/.cache/ea-work/EV_PnC_Consent_registry",
         "files": [
           "BACKLOG.md",
           "TODO.md"
@@ -1992,7 +1996,7 @@
       },
       "backlog": {
         "repo_name": "EV_PnC_Consent_testkit",
-        "repo_path": "/Users/alicopur/.cache/zp-EV_PnC_Consent_testkit",
+        "repo_path": "/Users/alicopur/.cache/ea-work/EV_PnC_Consent_testkit",
         "files": [
           "BACKLOG.md",
           "TODO.md"
@@ -2094,12 +2098,12 @@
         "zero_python_required": false,
         "guardrails": [
           "redis:8.4.0-alpine",
-          "mongo:8.2.4"
+          "mongo:8.0.37"
         ]
       },
       "backlog": {
         "repo_name": "OPF-Agentive-Platform",
-        "repo_path": "/Users/alicopur/.cache/zp-OPF-Agentive-Platform",
+        "repo_path": "/Users/alicopur/.cache/ea-work/OPF-Agentive-Platform",
         "files": [
           "BACKLOG.md",
           "TODO.md"
@@ -2220,7 +2224,7 @@
         "cve_passed": true,
         "images_total": 16,
         "critical_count": 0,
-        "high_count": 58,
+        "high_count": 12,
         "kev_count": 0,
         "blocking_count": 0
       },
@@ -2237,12 +2241,12 @@
         "zero_python_required": false,
         "guardrails": [
           "redis:8.4.0-alpine",
-          "mongo:8.2.4"
+          "mongo:8.0.37"
         ]
       },
       "backlog": {
         "repo_name": "OPF-Agentive-Platform-V3",
-        "repo_path": "/Users/alicopur/.cache/zp-OPF-Agentive-Platform-V3",
+        "repo_path": "/Users/alicopur/.cache/ea-work/OPF-Agentive-Platform-V3",
         "files": [
           "BACKLOG.md",
           "TODO.md"
@@ -2363,7 +2367,7 @@
         "cve_passed": true,
         "images_total": 16,
         "critical_count": 0,
-        "high_count": 58,
+        "high_count": 12,
         "kev_count": 0,
         "blocking_count": 0
       },
@@ -2380,12 +2384,12 @@
         "zero_python_required": false,
         "guardrails": [
           "redis:8.4.0-alpine",
-          "mongo:8.2.4"
+          "mongo:8.0.37"
         ]
       },
       "backlog": {
         "repo_name": "OPF_Agentive_Platform_V4",
-        "repo_path": "/Users/alicopur/.cache/zp-OPF_Agentive_Platform_V4",
+        "repo_path": "/Users/alicopur/.cache/ea-work/OPF_Agentive_Platform_V4",
         "files": [
           "BACKLOG.md",
           "TODO.md"
@@ -2564,7 +2568,7 @@
       },
       "backlog": {
         "repo_name": "cvedetector",
-        "repo_path": "/Users/alicopur/.cache/zp-cvedetector",
+        "repo_path": "/Users/alicopur/.cache/ea-work/cvedetector",
         "files": null,
         "open_count": 0,
         "done_count": 0
@@ -2590,7 +2594,7 @@
         "domain": "News \u0026 Intelligence",
         "adm_phase": "Phase C / D (Agentic Pipeline)",
         "bdat_layer": "Data + Application",
-        "target_stack": "Node.js 24 TS + Mongo 8.2.4 + Redis 8.4",
+        "target_stack": "Node.js 24 TS + Mongo 8.0.37 + Redis 8.4",
         "category": "news",
         "zero_python_required": false,
         "guardrails": [
@@ -2601,7 +2605,7 @@
       },
       "backlog": {
         "repo_name": "daily-ev-news-agent",
-        "repo_path": "/Users/alicopur/.cache/zp-daily-ev-news-agent",
+        "repo_path": "/Users/alicopur/.cache/ea-work/daily-ev-news-agent",
         "files": [
           "BACKLOG.md"
         ],
@@ -2617,7 +2621,7 @@
         "cve_passed": true,
         "images_total": 31,
         "critical_count": 0,
-        "high_count": 161,
+        "high_count": 23,
         "kev_count": 0,
         "blocking_count": 0
       },
@@ -2631,15 +2635,15 @@
         "bdat_layer": "Application + Tech",
         "target_stack": "Go 1.27 + AWS Lambda",
         "category": "news",
-        "zero_python_required": false,
+        "zero_python_required": true,
         "guardrails": [
-          "Go Runtime",
+          "ADR-0024 Decision Pending",
           "AWAF Cost \u0026 Reliability"
         ]
       },
       "backlog": {
         "repo_name": "daily-ev-news-serverless-go",
-        "repo_path": "/Users/alicopur/.cache/zp-daily-ev-news-serverless-go",
+        "repo_path": "/Users/alicopur/.cache/ea-work/daily-ev-news-serverless-go",
         "files": null,
         "open_count": 0,
         "done_count": 0
@@ -2647,7 +2651,7 @@
       "guardrails": {
         "repo_name": "daily-ev-news-serverless-go",
         "python_files": 7,
-        "zero_python_ok": true,
+        "zero_python_ok": false,
         "gitignore_guardrail": false,
         "cve_scanned": true,
         "cve_passed": true,
@@ -2657,6 +2661,7 @@
         "kev_count": 0,
         "blocking_count": 0,
         "notes": [
+          "Zero-Python violation: .py files remain",
           "Missing artifact guardrail block in .gitignore"
         ]
       },
@@ -2677,7 +2682,7 @@
       },
       "backlog": {
         "repo_name": "daily-news-agent",
-        "repo_path": "/Users/alicopur/.cache/zp-daily-news-agent",
+        "repo_path": "/Users/alicopur/.cache/ea-work/daily-news-agent",
         "files": null,
         "open_count": 0,
         "done_count": 0
@@ -2712,7 +2717,7 @@
       },
       "backlog": {
         "repo_name": "dashboard-service",
-        "repo_path": "/Users/alicopur/.cache/zp-dashboard-service",
+        "repo_path": "/Users/alicopur/.cache/ea-work/dashboard-service",
         "files": null,
         "open_count": 0,
         "done_count": 0
@@ -2747,7 +2752,7 @@
       },
       "backlog": {
         "repo_name": "demo-camunda-k8s",
-        "repo_path": "/Users/alicopur/.cache/zp-demo-camunda-k8s",
+        "repo_path": "/Users/alicopur/.cache/ea-work/demo-camunda-k8s",
         "files": null,
         "open_count": 0,
         "done_count": 0
@@ -2783,7 +2788,7 @@
       },
       "backlog": {
         "repo_name": "enterprise-architecture-observer",
-        "repo_path": "/Users/alicopur/.cache/zp-enterprise-architecture-observer",
+        "repo_path": "/Users/alicopur/.cache/ea-work/enterprise-architecture-observer",
         "files": [
           "BACKLOG.md"
         ],
@@ -2860,7 +2865,7 @@
       },
       "backlog": {
         "repo_name": "enterprise-loan-management-system",
-        "repo_path": "/Users/alicopur/.cache/zp-enterprise-loan-management-system",
+        "repo_path": "/Users/alicopur/.cache/ea-work/enterprise-loan-management-system",
         "files": null,
         "open_count": 0,
         "done_count": 0
@@ -2895,7 +2900,7 @@
       },
       "backlog": {
         "repo_name": "neo-fintechbankx-bpo-process-orchestration",
-        "repo_path": "/Users/alicopur/.cache/zp-neo-fintechbankx-bpo-process-orchestration",
+        "repo_path": "/Users/alicopur/.cache/ea-work/neo-fintechbankx-bpo-process-orchestration",
         "files": null,
         "open_count": 0,
         "done_count": 0
