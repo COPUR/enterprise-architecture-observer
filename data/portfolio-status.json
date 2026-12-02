@@ -1,0 +1,2919 @@
+{
+  "generated_at": "2026-12-02T04:25:06Z",
+  "total_repos": 34,
+  "zero_python_required": 22,
+  "zero_python_passed": 22,
+  "gitignore_passed": 33,
+  "cve_scanned_count": 34,
+  "cve_passed_count": 34,
+  "open_backlog_items": 89,
+  "done_backlog_items": 163,
+  "by_category": {
+    "consent": 6,
+    "ev-pnc": 14,
+    "fintech": 7,
+    "governance": 3,
+    "news": 4
+  },
+  "by_adm_phase": {
+    "Phase A / B (Governance)": 1,
+    "Phase B / C (BPM)": 1,
+    "Phase B / C / D": 3,
+    "Phase B / C / D (Agentic Core)": 1,
+    "Phase C (Avro Contracts)": 1,
+    "Phase C (Billing)": 1,
+    "Phase C (Dashboard UI)": 1,
+    "Phase C (Data / Canonical)": 1,
+    "Phase C (Data / Contracts)": 1,
+    "Phase C (Gateway)": 1,
+    "Phase C (Loyalty)": 1,
+    "Phase C (PDP Engine)": 1,
+    "Phase C (Registry)": 1,
+    "Phase C (Routing)": 1,
+    "Phase C (eMSP Core)": 1,
+    "Phase C / D": 1,
+    "Phase C / D (Agentic Pipeline)": 1,
+    "Phase C / D (Telemetry)": 1,
+    "Phase C / D / E (Microservices)": 1,
+    "Phase C / G (Analytics)": 1,
+    "Phase C / G (Payments)": 1,
+    "Phase D (Cloud Infra)": 1,
+    "Phase D (Consent Infra)": 1,
+    "Phase D (K8s Camunda)": 1,
+    "Phase D (Serverless)": 1,
+    "Phase D / G (DevSecOps)": 1,
+    "Phase D / G (Test Verification)": 1,
+    "Phase G (Conformance)": 1,
+    "Phase G / H (Security Gate)": 1,
+    "Preliminary / A (Vision \u0026 SSOT)": 1,
+    "Preliminary / A / B / C / D": 1,
+    "Preliminary / G / H (Portfolio)": 1
+  },
+  "strategy_markdown": "# COPUR Enterprise Architecture Strategy \u0026 Portfolio Status\n\n- **Generated:** `2026-12-02T04:25:06Z`\n- **Tracked Repositories:** 34\n- **Zero-Python Conformance (ADR-0021):** 22 / 22 PASS\n- **Container CVE Gate (CRITICAL / KEV):** 34 / 34 PASS\n- **Gitignore Artifact Guardrails:** 33 / 34 PASS\n- **Backlog Progress:** 163 done, 89 open\n\n## TOGAF ADM \u0026 BDAT Domain Portfolio\n\n| Repository | Domain | ADM Phase | BDAT | Target Stack | Zero-Python | CVE Gate | Backlog (Open/Done) |\n|---|---|---|---|---|---|---|---|\n| AgentiveArchitectureFW_v3 | FinTech / Banking | Phase B / C / D (Agentic Core) | B+D+A+T | Java 21+ / Spring + Temporal | N/A | PASS (0 CRIT, 6 HIGH) | 6 / 19 |\n| COPUR-portfolio | EA Strategy | Preliminary / A (Vision \u0026 SSOT) | Business + Data | Markdown + TOGAF ADM | N/A | PASS (0 CRIT, 0 HIGH) | 0 / 0 |\n| EV_PNC_docs | EV Plug\u0026Charge | Preliminary / A / B / C / D | B+D+A+T | Go 1.27 | PASS (0) | PASS (0 CRIT, 0 HIGH) | 1 / 5 |\n| EV_PNC_hub-contracts | EV Plug\u0026Charge | Phase C (Data / Contracts) | Data + Application | Go 1.27 + YAML Pins | PASS (0) | PASS (0 CRIT, 0 HIGH) | 3 / 7 |\n| EV_PNC_hub-gateway | EV Plug\u0026Charge | Phase C (Gateway) | Application | Java 26 + Gradle | PASS (0) | PASS (0 CRIT, 0 HIGH) | 3 / 8 |\n| EV_PNC_infra | EV Plug\u0026Charge | Phase D (Cloud Infra) | Technology | Go 1.27 + IaC | PASS (0) | PASS (0 CRIT, 0 HIGH) | 2 / 4 |\n| EV_PNC_infra-modules | EV Plug\u0026Charge | Phase D / G (DevSecOps) | Technology | Go 1.27 + Terraform/Helm | PASS (0) | PASS (0 CRIT, 0 HIGH) | 3 / 9 |\n| EV_PNC_invoicing | EV Plug\u0026Charge | Phase C (Billing) | Business + Data | Java 26 + Gradle | PASS (0) | PASS (0 CRIT, 0 HIGH) | 2 / 2 |\n| EV_PNC_loyalty | EV Plug\u0026Charge | Phase C (Loyalty) | Application + Data | Java 26 + Gradle | PASS (0) | PASS (0 CRIT, 0 HIGH) | 2 / 2 |\n| EV_PNC_ocpi-emsp | EV Plug\u0026Charge | Phase C (eMSP Core) | Application | Java 26 + Gradle | PASS (0) | PASS (0 CRIT, 0 HIGH) | 5 / 0 |\n| EV_PNC_ocpi-model | EV Plug\u0026Charge | Phase C (Data / Canonical) | Data + Application | Go 1.27 + Java 26 | PASS (0) | PASS (0 CRIT, 0 HIGH) | 3 / 8 |\n| EV_PNC_payments | EV Plug\u0026Charge | Phase C / G (Payments) | Business + App + Data | Java 26 + Gradle | PASS (0) | PASS (0 CRIT, 0 HIGH) | 2 / 2 |\n| EV_PNC_pilot-analytics | EV Plug\u0026Charge | Phase C / G (Analytics) | Data + Application | Java 26 + Spring Boot 4.1 | PASS (0) | PASS (0 CRIT, 0 HIGH) | 3 / 9 |\n| EV_PNC_planner | EV Plug\u0026Charge | Phase C (Routing) | Application | Go 1.27 | PASS (0) | PASS (0 CRIT, 0 HIGH) | 2 / 2 |\n| EV_PNC_simulator | EV Plug\u0026Charge | Phase D / G (Test Verification) | Application + Tech | Go 1.27 + Distroless | PASS (0) | PASS (0 CRIT, 0 HIGH) | 3 / 9 |\n| EV_PNC_telemetry | EV Plug\u0026Charge | Phase C / D (Telemetry) | Data + Tech | Go 1.27 | PASS (0) | PASS (0 CRIT, 0 HIGH) | 4 / 8 |\n| EV_PnC_Consent_contracts | Consent Governance | Phase C (Avro Contracts) | Data + Application | Java 26 + Avro 1.12 | PASS (0) | PASS (0 CRIT, 0 HIGH) | 3 / 7 |\n| EV_PnC_Consent_decision | Consent Governance | Phase C (PDP Engine) | Application | Java 26 + Gradle | PASS (0) | PASS (0 CRIT, 0 HIGH) | 3 / 7 |\n| EV_PnC_Consent_docs | Consent Governance | Phase A / B (Governance) | Business + Data | Go 1.27 | PASS (0) | PASS (0 CRIT, 0 HIGH) | 2 / 4 |\n| EV_PnC_Consent_infra | Consent Governance | Phase D (Consent Infra) | Technology | Go 1.27 + IaC | PASS (0) | PASS (0 CRIT, 0 HIGH) | 2 / 2 |\n| EV_PnC_Consent_registry | Consent Governance | Phase C (Registry) | Data + Application | Java 26 + Gradle | PASS (0) | PASS (0 CRIT, 0 HIGH) | 4 / 6 |\n| EV_PnC_Consent_testkit | Consent Governance | Phase G (Conformance) | Technology | Java 26 + Gradle | PASS (0) | PASS (0 CRIT, 0 HIGH) | 3 / 8 |\n| OPF-Agentive-Platform | Open Finance (OPF) | Phase B / C / D | B+D+A+T | Java + Spring + Temporal + Kafka | N/A | PASS (0 CRIT, 58 HIGH) | 5 / 12 |\n| OPF-Agentive-Platform-V3 | Open Finance (OPF) | Phase B / C / D | B+D+A+T | Java + Spring + Temporal + Kafka | N/A | PASS (0 CRIT, 58 HIGH) | 8 / 9 |\n| OPF_Agentive_Platform_V4 | Open Finance (OPF) | Phase B / C / D | B+D+A+T | Java + Spring + Temporal + Kafka | N/A | PASS (0 CRIT, 58 HIGH) | 13 / 10 |\n| cvedetector | DevSecOps Governance | Phase G / H (Security Gate) | Technology | Go 1.27 + NVD/OSV/KEV | PASS (0) | PASS (0 CRIT, 0 HIGH) | 0 / 0 |\n| daily-ev-news-agent | News \u0026 Intelligence | Phase C / D (Agentic Pipeline) | Data + Application | Node.js 24 TS + Mongo 8.2.4 + Redis 8.4 | N/A | PASS (0 CRIT, 161 HIGH) | 0 / 0 |\n| daily-ev-news-serverless-go | News \u0026 Intelligence | Phase D (Serverless) | Application + Tech | Go 1.27 + AWS Lambda | N/A | PASS (0 CRIT, 0 HIGH) | 0 / 0 |\n| daily-news-agent | News \u0026 Intelligence | Phase C / D | Application | Node.js 24 TS + Prisma | N/A | PASS (0 CRIT, 0 HIGH) | 0 / 0 |\n| dashboard-service | News \u0026 Intelligence | Phase C (Dashboard UI) | Application | Node.js 24 TS + Vite | N/A | PASS (0 CRIT, 0 HIGH) | 0 / 0 |\n| demo-camunda-k8s | Banking BPM | Phase D (K8s Camunda) | Application + Tech | Java 26 + K8s | N/A | PASS (0 CRIT, 27 HIGH) | 0 / 0 |\n| enterprise-architecture-observer | EA Observability | Preliminary / G / H (Portfolio) | B+D+A+T | Go 1.27 + Distroless | PASS (0) | PASS (0 CRIT, 0 HIGH) | 2 / 4 |\n| enterprise-loan-management-system | Enterprise Banking | Phase C / D / E (Microservices) | B+D+A+T | Java + Gradle + K8s | N/A | PASS (0 CRIT, 94 HIGH) | 0 / 0 |\n| neo-fintechbankx-bpo-process-orchestration | Banking BPO | Phase B / C (BPM) | Business + App | Camunda 8 + Spring + K8s | N/A | PASS (0 CRIT, 27 HIGH) | 0 / 0 |\n",
+  "repos": [
+    {
+      "profile": {
+        "name": "AgentiveArchitectureFW_v3",
+        "domain": "FinTech / Banking",
+        "adm_phase": "Phase B / C / D (Agentic Core)",
+        "bdat_layer": "B+D+A+T",
+        "target_stack": "Java 21+ / Spring + Temporal",
+        "category": "fintech",
+        "zero_python_required": false,
+        "guardrails": [
+          "redis:8.4.0-alpine",
+          "redpanda:v26.1.14"
+        ]
+      },
+      "backlog": {
+        "repo_name": "AgentiveArchitectureFW_v3",
+        "repo_path": "/Users/alicopur/.cache/zp-AgentiveArchitectureFW_v3",
+        "files": [
+          "BACKLOG.md",
+          "TODO.md"
+        ],
+        "open_count": 6,
+        "done_count": 19,
+        "stories": [
+          {
+            "source": "TODO.md",
+            "section": "P0 — Build, Toolchain \u0026 Security Baseline",
+            "title": "Validate Maven toolchain on Java 26 JVM runtime (`\u003cjava.version\u003e21\u003c/java.version\u003e` bytecode target for Spring Boot 3.2.3 ASM compatibility), add `\u003cbyte-buddy.version\u003e1.17.5\u003c/byte-buddy.version\u003e`, and add `jacoco-maven-plugin` `0.8.15`.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "P0 — Build, Toolchain \u0026 Security Baseline",
+            "title": "Add comprehensive compile and runtime artifact guardrails block to `.gitignore`.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "P0 — Build, Toolchain \u0026 Security Baseline",
+            "title": "Enforce fail-closed required runtime config validation outside `local`/`test` profiles (`RequiredRuntimeConfigValidator`).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "P0 — Build, Toolchain \u0026 Security Baseline",
+            "title": "Enforce session-ID path traversal sanitization, PII regex masking, and low-trust memory write blocking in `PersistentMemoryManager`.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "P0 — Build, Toolchain \u0026 Security Baseline",
+            "title": "Encrypt `PersistentMemoryManager` session files at rest with AES-256-GCM via `MemoryEncryptionCodec` (`ENC:v1:` prefix, tamper fail-closed) (`EAF-US-010` — `MemoryEncryptionCodecTest`: 5/5, `PersistentMemoryManagerTest`: 5/5).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "P0 — Build, Toolchain \u0026 Security Baseline",
+            "title": "Implement executable `SecurityConfig` and `CdeVerifier` checks for FAPI2 DPoP (`typ=dpop+jwt`, `htm`, `htu`, `jti` replay, `iat` freshness), mTLS certificate SHA-256 thumbprints, and CDE ingress isolation (`EAF-US-018` — `CdeVerifierTest`: 7/7).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "P1 — Runtime Consolidation \u0026 Documentation Truth",
+            "title": "Quarantine legacy unsupported `agents/*` and `services/*` classes from Spring component scanning (`LegacyAgentQuarantineTest`).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "P1 — Runtime Consolidation \u0026 Documentation Truth",
+            "title": "Fix stale `app/...` and nonexistent file references across `README.md`, `business_architecture_v3.md`, `data_architecture_v3.md`, `application_architecture_v3.md`, `technology_architecture_v3.md`, and `strategy_and_governance_v3.md`.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "P1 — Runtime Consolidation \u0026 Documentation Truth",
+            "title": "Complete `ADR-004` and add `ADR-005` / `ADR-006` in `x_bank-core/2_strategic_decisions_v3.md`.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "P1 — Runtime Consolidation \u0026 Documentation Truth",
+            "title": "Repair the Build-vs-Buy table in `x_bank-core/8_togaf_agile_radar_and_enterprise_governance_v3.md` (`8.4.3`).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "P1 — Runtime Consolidation \u0026 Documentation Truth",
+            "title": "Create TOGAF 10 ADM Cycle review (`docs/togaf_adm_cycle_review_v3.md`), `BACKLOG.md`, `TODO.md`, and `x_bank-core/togaf_adm_cycle_v3.puml` + `.svg`/`.png`.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "P1 — Runtime Consolidation \u0026 Documentation Truth",
+            "title": "Add Jackson JSON array/field validation for `RequirementOrchestratorActivitiesImpl` PRD task outputs (`EAF-US-005` — `RequirementOrchestratorActivitiesImplTest`: 5/5).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "P1 — Runtime Consolidation \u0026 Documentation Truth",
+            "title": "Add Temporal `TestWorkflowEnvironment` integration tests for `OpenFinanceWorkflowImpl` HITL `approveCab(true/false)` signal/resume (`EAF-US-014` — `OpenFinanceWorkflowImplTest`: 3/3).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "P1 — Runtime Consolidation \u0026 Documentation Truth",
+            "title": "Extend `PiiMaskerFilter` and `LogSanitizer` for UAE Emirates IDs, customer IDs, labeled 64-char hex card tokens, and single-line CRLF sanitization (`EAF-US-011` — `PiiMaskerFilterTest`: 4/4, `LogSanitizerTest`: 2/2).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "P2 — Data Migrations, Typed Domain Ports \u0026 REST APIs",
+            "title": "Create Flyway migrations (`V1`–`V4`) under `src/main/resources/db/migration/` for `regulatory_rules`, accounts, CDE cards, TRA/CAB audit logs, and regulatory seeds; add `application-openshift.yml` with `ddl-auto: validate` and `flyway.enabled: true` (`EAF-US-013` — `FlywayMigrationAndProfileTest`: 2/2).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "P2 — Data Migrations, Typed Domain Ports \u0026 REST APIs",
+            "title": "Replace fixed mock vector embedding in `VectorRuleAdapter` with an embedding port and `pgvector` similarity query (`EAF-US-012`).",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "P2 — Data Migrations, Typed Domain Ports \u0026 REST APIs",
+            "title": "Add REST controllers (`AccountBalanceController`, `CardAuthorizationController`, `HealthController`) and FAPI2 DTO records for `GET /api/v1/accounts/{accountId}/balance` and `POST /api/v1/cards/authorize` (`EAF-US-016` — `AccountBalanceControllerTest`: 4/4, `CardAuthorizationControllerTest`: 4/4).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "P2 — Data Migrations, Typed Domain Ports \u0026 REST APIs",
+            "title": "Extract `AgentConfiguration` out of hardcoded `OpenFinanceWorkflowImpl` into profile-backed configuration (`EAF-US-017`).",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "P2 — Data Migrations, Typed Domain Ports \u0026 REST APIs",
+            "title": "Replace mock/string return values in `ComplianceService`, `TopologyService`, and `QualityService` with typed domain records and outbound ports (`EAF-US-008`, `EAF-US-015`).",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "P2 — Data Migrations, Typed Domain Ports \u0026 REST APIs",
+            "title": "Add missing `redis-headless` / `postgres-headless` Services (`04a`, `05a`), liveness/readiness probes, pinned container image versions (`redis:7.2.5-alpine`, `pgvector/pgvector:pg16`), and NetworkPolicies (`06-network-policy.yaml`) under `infrastructure/k8s/` (`EAF-US-019`).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "P2 — Data Migrations, Typed Domain Ports \u0026 REST APIs",
+            "title": "Add non-root multi-stage `Dockerfile` aligned with Java 21 bytecode / JDK 26 JVM runtime and `01-deployment.yaml` (`EAF-US-020`).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "P2 — Data Migrations, Typed Domain Ports \u0026 REST APIs",
+            "title": "Upgrade Spring Boot `3.2.3` -\u003e `4.1.x` for native `--release 26` classfiles and repackaging (`EAF-US-025`).",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "P3 — Governance Artifacts, DORA/Tech Radar \u0026 Diagram Automation",
+            "title": "Implement `QualityGates`, `TriangleValidatorTest`, `DebtCalculator`, and deterministic `TraReport` JSON artifact export (`EAF-US-023` — `QualityGatesTest`: 4/4, `DebtCalculatorTest`: 4/4, `TriangleValidatorTest`: 3/3).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "P3 — Governance Artifacts, DORA/Tech Radar \u0026 Diagram Automation",
+            "title": "Implement anonymized DORA metric aggregation and Tech Radar drift event emission (`EAF-US-024`).",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "P3 — Governance Artifacts, DORA/Tech Radar \u0026 Diagram Automation",
+            "title": "Add ArchUnit architecture boundary checks and Markdown link checks to `.github/workflows/ci.yml` (`EAF-US-003`, `EAF-US-024`).",
+            "done": false
+          }
+        ]
+      },
+      "guardrails": {
+        "repo_name": "AgentiveArchitectureFW_v3",
+        "python_files": 0,
+        "zero_python_ok": true,
+        "gitignore_guardrail": true,
+        "cve_scanned": true,
+        "cve_passed": true,
+        "images_total": 8,
+        "critical_count": 0,
+        "high_count": 6,
+        "kev_count": 0,
+        "blocking_count": 0
+      },
+      "local_found": true
+    },
+    {
+      "profile": {
+        "name": "COPUR-portfolio",
+        "domain": "EA Strategy",
+        "adm_phase": "Preliminary / A (Vision \u0026 SSOT)",
+        "bdat_layer": "Business + Data",
+        "target_stack": "Markdown + TOGAF ADM",
+        "category": "governance",
+        "zero_python_required": false,
+        "guardrails": [
+          "Portfolio SSOT"
+        ]
+      },
+      "backlog": {
+        "repo_name": "COPUR-portfolio",
+        "repo_path": "/Users/alicopur/Documents/GitHub/COPUR-portfolio",
+        "files": [
+          "BACKLOG.md"
+        ],
+        "open_count": 0,
+        "done_count": 0
+      },
+      "guardrails": {
+        "repo_name": "COPUR-portfolio",
+        "python_files": 7,
+        "zero_python_ok": true,
+        "gitignore_guardrail": true,
+        "cve_scanned": true,
+        "cve_passed": true,
+        "images_total": 0,
+        "critical_count": 0,
+        "high_count": 0,
+        "kev_count": 0,
+        "blocking_count": 0
+      },
+      "local_found": true
+    },
+    {
+      "profile": {
+        "name": "EV_PNC_docs",
+        "domain": "EV Plug\u0026Charge",
+        "adm_phase": "Preliminary / A / B / C / D",
+        "bdat_layer": "B+D+A+T",
+        "target_stack": "Go 1.27",
+        "category": "ev-pnc",
+        "zero_python_required": true,
+        "guardrails": [
+          "ADR-0021 Zero-Python",
+          "ADR-0022/0023 Observability"
+        ]
+      },
+      "backlog": {
+        "repo_name": "EV_PNC_docs",
+        "repo_path": "/Users/alicopur/.cache/zp-EV_PNC_docs",
+        "files": [
+          "BACKLOG.md",
+          "TODO.md"
+        ],
+        "open_count": 1,
+        "done_count": 5,
+        "stories": [
+          {
+            "source": "BACKLOG.md",
+            "section": "EV_PNC_docs — Backlog",
+            "title": "**PDOC-01..04**: Consolidate RFP v2.1, pilot specs, ADRs `0001`–`0019`, Java+Go runtime baseline, PlantUML diagrams, and SHA-pinned fitness checks.",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "EV_PNC_docs — Backlog",
+            "title": "**PDOC-05 (`X-12`)**: Provision Wave 2 commercial repos (`EV_PNC_loyalty`, `EV_PNC_invoicing`, `EV_PNC_payments`, `EV_PNC_planner`).",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "EV_PNC_docs — Backlog",
+            "title": "**PDOC-06 (`P1-02`)**: Record `ADR-0020` Türkiye dual-region Managed Kubernetes (`tr-istanbul-1` + `tr-ankara-1`) hosting baseline.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_docs — TODO",
+            "title": "Verify `eventflow_check.py --strict`, `packaging_check.py --strict`, `.gitignore`, and `audit.py`.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_docs — TODO",
+            "title": "Record `P1-02` Türkiye dual-region Managed Kubernetes decision (`ADR-0020`).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_docs — TODO",
+            "title": "Record 2026-12-07 corridor pilot go/no-go gate evidence.",
+            "done": false
+          }
+        ]
+      },
+      "guardrails": {
+        "repo_name": "EV_PNC_docs",
+        "python_files": 0,
+        "zero_python_ok": true,
+        "gitignore_guardrail": true,
+        "cve_scanned": true,
+        "cve_passed": true,
+        "images_total": 0,
+        "critical_count": 0,
+        "high_count": 0,
+        "kev_count": 0,
+        "blocking_count": 0
+      },
+      "local_found": true
+    },
+    {
+      "profile": {
+        "name": "EV_PNC_hub-contracts",
+        "domain": "EV Plug\u0026Charge",
+        "adm_phase": "Phase C (Data / Contracts)",
+        "bdat_layer": "Data + Application",
+        "target_stack": "Go 1.27 + YAML Pins",
+        "category": "ev-pnc",
+        "zero_python_required": true,
+        "guardrails": [
+          "ADR-0021 Zero-Python",
+          "Contract Pinning"
+        ]
+      },
+      "backlog": {
+        "repo_name": "EV_PNC_hub-contracts",
+        "repo_path": "/Users/alicopur/.cache/zp-EV_PNC_hub-contracts",
+        "files": [
+          "BACKLOG.md",
+          "TODO.md"
+        ],
+        "open_count": 3,
+        "done_count": 7,
+        "stories": [
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed (Wave 1)",
+            "title": "**ROA-HC-01 (Vendor Contract Pins \u0026 Profiles)**: Pinned OICP 2.3 EMP/CPO and OPCP OpenAPI specs (`_sources/pins.json`, `SHA256SUMS`), Hubject/GIREVE/e-clearing profiles, OCPI 2.3.0→2.2.1 conversion table, and Hubject `StatusCode` mapping.",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed (Wave 1)",
+            "title": "**ROA-HC-02 (Requirements \u0026 Gherkin Conformance)**: Authored 122 hub requirements (`specs/*/spec.md`), ADRs `0001`–`0006`, `specs/traceability.csv`, and 21 Gherkin `.feature` suites.",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed (Wave 1)",
+            "title": "**ROA-HC-03 (Verification \u0026 Hygiene Gates)**: Added `tests/test_hub_contracts.py`, SHA-pinned `contracts-drift.yml`, pinned `auditor.yml` (`required-checks: \"review / verdict\"`), `review.yml`, `CLAUDE.md`, `.github/CODEOWNERS`, and `.gitignore` artifact guardrails.",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Next Waves (Wave 2–3)",
+            "title": "**ROA-HC-04 (`Q-ERR-1`)**: Confirm Hubject `StatusCode` refusal mapping against live Hubject QA / support and promote `confidence: inference` → `fact`.",
+            "done": false
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Next Waves (Wave 2–3)",
+            "title": "**ROA-HC-05 (Phase 5 e-clearing.net)**: Promote e-clearing.net OCPI 2.2.1 profile inferences after Charge Club connection test access.",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_hub-contracts — Active TODO Checklist",
+            "title": "Consolidate `origin/claude/project-thread-r4vout` (67 files), `CLAUDE.md`, `.github/CODEOWNERS`, `review.yml`, and pinned `auditor.yml` onto `main` while preserving `.gitleaks.toml`.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_hub-contracts — Active TODO Checklist",
+            "title": "Add `tests/test_hub_contracts.py` verifying `SHA256SUMS`, `pins.json`, YAML/JSON specs \u0026 profiles, Hubject `StatusCode` mapping, and Gherkin `.feature` files.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_hub-contracts — Active TODO Checklist",
+            "title": "SHA-pin all GitHub Actions in `.github/workflows/contracts-drift.yml` with top-level `permissions: contents: read`.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_hub-contracts — Active TODO Checklist",
+            "title": "Run unit tests and clean Python cache directories (`__pycache__`, `.pytest_cache`).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_hub-contracts — Active TODO Checklist",
+            "title": "Review weekly `contracts-drift.yml` upstream diffs before bumping `_sources/pins.json`.",
+            "done": false
+          }
+        ]
+      },
+      "guardrails": {
+        "repo_name": "EV_PNC_hub-contracts",
+        "python_files": 0,
+        "zero_python_ok": true,
+        "gitignore_guardrail": true,
+        "cve_scanned": true,
+        "cve_passed": true,
+        "images_total": 0,
+        "critical_count": 0,
+        "high_count": 0,
+        "kev_count": 0,
+        "blocking_count": 0
+      },
+      "local_found": true
+    },
+    {
+      "profile": {
+        "name": "EV_PNC_hub-gateway",
+        "domain": "EV Plug\u0026Charge",
+        "adm_phase": "Phase C (Gateway)",
+        "bdat_layer": "Application",
+        "target_stack": "Java 26 + Gradle",
+        "category": "ev-pnc",
+        "zero_python_required": true,
+        "guardrails": [
+          "AWAF Reliability",
+          "Zero-Python"
+        ]
+      },
+      "backlog": {
+        "repo_name": "EV_PNC_hub-gateway",
+        "repo_path": "/Users/alicopur/.cache/zp-EV_PNC_hub-gateway",
+        "files": [
+          "BACKLOG.md",
+          "TODO.md"
+        ],
+        "open_count": 3,
+        "done_count": 8,
+        "stories": [
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed (Wave 1)",
+            "title": "**ROA-HG-01 (`ADR-0018` Adapter Framework)**: Implemented `hub-core` ports, resilience guards, OCPI 2.3.0→2.2.1 compat, `HubAdapterContract`, `hub-hubject` (OICP 2.3), and `hub-gireve` (OCPI 2.2.1).",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed (Wave 1)",
+            "title": "**ROA-HG-02 (`ADR-0012 rev 0.4` Java 26 + Wrapper + `hub-echx`)**: Added Gradle 9.8.2 wrapper, aligned toolchain to Java 26 (`-Xlint:all -Werror`), implemented Phase-5 e-clearing.net adapter (`hub-echx`, `EchxHubAdapter`, `EchxHubAdapterTest`), and added non-root pinned `Dockerfile`.",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed (Wave 1)",
+            "title": "**ROA-HG-03 (CI \u0026 Hygiene Gates)**: SHA-pinned `ci.yml`, pinned `auditor.yml` (`required-checks: \"review / verdict\"`), `review.yml`, `CLAUDE.md`, `.github/CODEOWNERS`, and `.gitignore` artifact guardrails.",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Next Waves (Wave 2–3)",
+            "title": "**ROA-HG-04 (HTTP \u0026 Kafka Edge Bindings)**: Wire Spring Boot 4 virtual-thread HTTP controllers, mTLS transport, and Kafka event consumers/producers when `hub-gateway` service runtime is activated.",
+            "done": false
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Next Waves (Wave 2–3)",
+            "title": "**ROA-HG-05 (OPCP / PNCP Plug\u0026Charge Adapters)**: Implement Hubject OPCP and GIREVE PNCP certificate-provisioning clients once hub QA access is granted.",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_hub-gateway — Active TODO Checklist",
+            "title": "Consolidate `origin/claude/project-thread-r4vout`, `CLAUDE.md`, `.github/CODEOWNERS`, `review.yml`, and pinned `auditor.yml` onto `main`.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_hub-gateway — Active TODO Checklist",
+            "title": "Add Gradle 9.8.2 wrapper and align all modules to Java 26 (`JavaLanguageVersion.of(26)`).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_hub-gateway — Active TODO Checklist",
+            "title": "Implement `hub-echx` (`com.evpnc.hub.echx.EchxHubAdapter`) + `EchxHubAdapterTest.java` passing `HubAdapterContract`.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_hub-gateway — Active TODO Checklist",
+            "title": "Add non-root pinned `Dockerfile`, SHA-pinned `ci.yml`, and `.gitignore` artifact guardrails.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_hub-gateway — Active TODO Checklist",
+            "title": "Run `./gradlew clean test --no-daemon` across all 4 modules (100% pass) and clean build caches.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_hub-gateway — Active TODO Checklist",
+            "title": "Wire `EV_PNC_infra-modules/packaging/packaging_check.py` into PR CI once multi-repo packaging graph includes `hub-echx`.",
+            "done": false
+          }
+        ]
+      },
+      "guardrails": {
+        "repo_name": "EV_PNC_hub-gateway",
+        "python_files": 0,
+        "zero_python_ok": true,
+        "gitignore_guardrail": true,
+        "cve_scanned": true,
+        "cve_passed": true,
+        "images_total": 2,
+        "critical_count": 0,
+        "high_count": 0,
+        "kev_count": 0,
+        "blocking_count": 0
+      },
+      "local_found": true
+    },
+    {
+      "profile": {
+        "name": "EV_PNC_infra",
+        "domain": "EV Plug\u0026Charge",
+        "adm_phase": "Phase D (Cloud Infra)",
+        "bdat_layer": "Technology",
+        "target_stack": "Go 1.27 + IaC",
+        "category": "ev-pnc",
+        "zero_python_required": true,
+        "guardrails": [
+          "ADR-0021 Zero-Python",
+          "AWAF Security"
+        ]
+      },
+      "backlog": {
+        "repo_name": "EV_PNC_infra",
+        "repo_path": "/Users/alicopur/.cache/zp-EV_PNC_infra",
+        "files": [
+          "BACKLOG.md",
+          "TODO.md"
+        ],
+        "open_count": 2,
+        "done_count": 4,
+        "stories": [
+          {
+            "source": "BACKLOG.md",
+            "section": "EV_PNC_infra — Backlog",
+            "title": "**PINF-01..03**: Wire `dev/test/preprod/prod` stacks, `TR-17`/`TR-18` isolation, SLO alerts, runbooks, and SHA-pinned CI.",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "EV_PNC_infra — Backlog",
+            "title": "**PINF-04a (`P1-02`, `TR-17`)**: Lock Türkiye dual-region Managed Kubernetes (`tr-istanbul-1` + `tr-ankara-1`) baseline and static egress onboarding runbook (`runbooks/static-egress-allowlist-onboarding.md`).",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "EV_PNC_infra — Backlog",
+            "title": "**PINF-04b (`TR-17` Live Cutover)**: Submit allocated live NAT gateway EIPs in Hubject QA/PROD partner portals upon cluster provisioning.",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_infra — TODO",
+            "title": "Verify all 4 env stacks, zero public IP literals, `.gitignore` guardrails, and `audit.py --public false`.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_infra — TODO",
+            "title": "Record `P1-02` Türkiye dual-region Managed Kubernetes baseline and `TR-17` onboarding checklist (`runbooks/static-egress-allowlist-onboarding.md`).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_infra — TODO",
+            "title": "Submit allocated live NAT egress EIPs in Hubject QA/PROD portals during live cluster bring-up.",
+            "done": false
+          }
+        ]
+      },
+      "guardrails": {
+        "repo_name": "EV_PNC_infra",
+        "python_files": 0,
+        "zero_python_ok": true,
+        "gitignore_guardrail": true,
+        "cve_scanned": true,
+        "cve_passed": true,
+        "images_total": 0,
+        "critical_count": 0,
+        "high_count": 0,
+        "kev_count": 0,
+        "blocking_count": 0
+      },
+      "local_found": true
+    },
+    {
+      "profile": {
+        "name": "EV_PNC_infra-modules",
+        "domain": "EV Plug\u0026Charge",
+        "adm_phase": "Phase D / G (DevSecOps)",
+        "bdat_layer": "Technology",
+        "target_stack": "Go 1.27 + Terraform/Helm",
+        "category": "ev-pnc",
+        "zero_python_required": true,
+        "guardrails": [
+          "forbid-python=true",
+          "Strict Action SHA Pinning"
+        ]
+      },
+      "backlog": {
+        "repo_name": "EV_PNC_infra-modules",
+        "repo_path": "/Users/alicopur/.cache/zp-EV_PNC_infra-modules",
+        "files": [
+          "BACKLOG.md",
+          "TODO.md"
+        ],
+        "open_count": 3,
+        "done_count": 9,
+        "stories": [
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed (Wave 1)",
+            "title": "**INFM-01 (`ci-auditor` \u0026 `ci-approver`)**: Shared `gitleaks` + `audit.py` repository hygiene gate (including compile/runtime build-artifact detection) and automated `approve.py` merge policy.",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed (Wave 1)",
+            "title": "**INFM-02 (`ci-reviewer`)**: Reusable AI PR review workflow (`ci-reviewer.yml`) with hash-pinned dependencies.",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed (Wave 1)",
+            "title": "**INFM-03 (`M-02` Packaging Gate)**: Component-graph ADP/SDP/SAP checker (`packaging_check.py`) and model semver+ADR rule (`change_rules.py`).",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed (Wave 1)",
+            "title": "**INFM-04 (Terraform Module Suite)**: Six reusable modules (`k8s-namespace`, `postgres-ha`, `redis-cache`, `kafka-strimzi-topics`, `worm-object-storage`, `mtls-gateway`) with mandatory cost-tag validation.",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed (Wave 1)",
+            "title": "**INFM-05 (Helm Library \u0026 Reusable Language CI)**: `ev-pnc-common` library chart and SHA-pinned reusable Java 26, Go, and Python workflows.",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Next Waves (Wave 2–3)",
+            "title": "**INFM-06 (`P1-02`)**: Bind cloud-provider-specific Terraform resource providers once the Türkiye hosting provider selection card (`P1-02`) is finalized.",
+            "done": false
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Next Waves (Wave 2–3)",
+            "title": "**INFM-07 (`X-10`)**: Add MirrorMaker 2 cross-DC replication Strimzi module after national-scale throughput baseline validation.",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_infra-modules — Active TODO Checklist",
+            "title": "Consolidate `packaging/` (`M-02`), `CLAUDE.md`, `.github/CODEOWNERS`, and `setup-repos.sh` onto `main`.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_infra-modules — Active TODO Checklist",
+            "title": "Enforce compile/runtime artifact hygiene in both `.gitignore` and `auditor/audit.py`.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_infra-modules — Active TODO Checklist",
+            "title": "Author reusable Terraform modules (`terraform/modules/*`) and Helm library chart (`helm/library/ev-pnc-common`).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_infra-modules — Active TODO Checklist",
+            "title": "Add SHA-pinned reusable CI workflows for Java 26, Go, and Python services.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_infra-modules — Active TODO Checklist",
+            "title": "Wire live provider backend plugins in `EV_PNC_infra` and `EV_PnC_Consent_infra` after `P1-02` sign-off.",
+            "done": false
+          }
+        ]
+      },
+      "guardrails": {
+        "repo_name": "EV_PNC_infra-modules",
+        "python_files": 0,
+        "zero_python_ok": true,
+        "gitignore_guardrail": true,
+        "cve_scanned": true,
+        "cve_passed": true,
+        "images_total": 0,
+        "critical_count": 0,
+        "high_count": 0,
+        "kev_count": 0,
+        "blocking_count": 0
+      },
+      "local_found": true
+    },
+    {
+      "profile": {
+        "name": "EV_PNC_invoicing",
+        "domain": "EV Plug\u0026Charge",
+        "adm_phase": "Phase C (Billing)",
+        "bdat_layer": "Business + Data",
+        "target_stack": "Java 26 + Gradle",
+        "category": "ev-pnc",
+        "zero_python_required": true,
+        "guardrails": [
+          "Kafka ISR/DLT",
+          "Zero-Python"
+        ]
+      },
+      "backlog": {
+        "repo_name": "EV_PNC_invoicing",
+        "repo_path": "/Users/alicopur/.cache/zp-EV_PNC_invoicing",
+        "files": [
+          "BACKLOG.md",
+          "TODO.md"
+        ],
+        "open_count": 2,
+        "done_count": 2,
+        "stories": [
+          {
+            "source": "BACKLOG.md",
+            "section": "EV_PNC_invoicing — Backlog",
+            "title": "**X-12 / INV-01**: Dual-event CDR+Capture join saga, idempotent GİB invoice issuance, `ev.invoice.invoice-state-changed.v1` outbox.",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "EV_PNC_invoicing — Backlog",
+            "title": "**INV-02 (`V-01`)**: Integrate selected GİB private integrator SOAP/REST adapter.",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_invoicing — TODO",
+            "title": "Pass Gradle tests, `check-no-build-artifacts.sh`, and `audit.py`.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_invoicing — TODO",
+            "title": "Confirm GİB issuer model on card `V-01`.",
+            "done": false
+          }
+        ]
+      },
+      "guardrails": {
+        "repo_name": "EV_PNC_invoicing",
+        "python_files": 0,
+        "zero_python_ok": true,
+        "gitignore_guardrail": true,
+        "cve_scanned": true,
+        "cve_passed": true,
+        "images_total": 1,
+        "critical_count": 0,
+        "high_count": 0,
+        "kev_count": 0,
+        "blocking_count": 0
+      },
+      "local_found": true
+    },
+    {
+      "profile": {
+        "name": "EV_PNC_loyalty",
+        "domain": "EV Plug\u0026Charge",
+        "adm_phase": "Phase C (Loyalty)",
+        "bdat_layer": "Application + Data",
+        "target_stack": "Java 26 + Gradle",
+        "category": "ev-pnc",
+        "zero_python_required": true,
+        "guardrails": [
+          "Kafka Outbox/DLT",
+          "Zero-Python"
+        ]
+      },
+      "backlog": {
+        "repo_name": "EV_PNC_loyalty",
+        "repo_path": "/Users/alicopur/.cache/zp-EV_PNC_loyalty",
+        "files": [
+          "BACKLOG.md",
+          "TODO.md"
+        ],
+        "open_count": 2,
+        "done_count": 2,
+        "stories": [
+          {
+            "source": "BACKLOG.md",
+            "section": "EV_PNC_loyalty — Backlog",
+            "title": "**X-12 / LOY-01 (`L-02`, `L-07`)**: Append-only ledger, min-heap expiry redemption, opt-in profiling gate, `ev.loyalty.bonus-earned.v1` outbox.",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "EV_PNC_loyalty — Backlog",
+            "title": "**LOY-02**: Persist PostgreSQL ledger entries with `(account_id, expires_at)` index.",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_loyalty — TODO",
+            "title": "Pass Gradle tests, `check-no-build-artifacts.sh`, and `audit.py`.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_loyalty — TODO",
+            "title": "Connect `ev.roaming.cdr-received.v1` \u0026 `ev.payment.payment-state-changed.v1` consumers.",
+            "done": false
+          }
+        ]
+      },
+      "guardrails": {
+        "repo_name": "EV_PNC_loyalty",
+        "python_files": 0,
+        "zero_python_ok": true,
+        "gitignore_guardrail": true,
+        "cve_scanned": true,
+        "cve_passed": true,
+        "images_total": 1,
+        "critical_count": 0,
+        "high_count": 0,
+        "kev_count": 0,
+        "blocking_count": 0
+      },
+      "local_found": true
+    },
+    {
+      "profile": {
+        "name": "EV_PNC_ocpi-emsp",
+        "domain": "EV Plug\u0026Charge",
+        "adm_phase": "Phase C (eMSP Core)",
+        "bdat_layer": "Application",
+        "target_stack": "Java 26 + Gradle",
+        "category": "ev-pnc",
+        "zero_python_required": true,
+        "guardrails": [
+          "Redis Streams Resilience",
+          "Zero-Python"
+        ]
+      },
+      "backlog": {
+        "repo_name": "EV_PNC_ocpi-emsp",
+        "repo_path": "/Users/alicopur/.cache/zp-EV_PNC_ocpi-emsp",
+        "files": [
+          "BACKLOG.md",
+          "TODO.md"
+        ],
+        "open_count": 5,
+        "done_count": 0,
+        "stories": [
+          {
+            "source": "TODO.md",
+            "section": "TODO",
+            "title": "Integrate `EV_PNC_ocpi-model` Avro schemas and Apicurio Registry serializer (`X-03`) once published.",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "TODO",
+            "title": "Add Kafka outbox relay worker polling `outbox_events` (`status = PENDING`) and marking `PUBLISHED` (`X-02` / `X-05`).",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "TODO",
+            "title": "Wire Kafka consumer listeners (with `(consumer, ce_id)` idempotency \u0026 DLT) for:",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "TODO",
+            "title": "Add outbound `RestClient` + Resilience4j adapter for CPO command dispatch and active token push.",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "TODO",
+            "title": "Run `EV_PNC_simulator` redelivery \u0026 failure kit (`X-07`) and virtual-thread pinning check (`X-10`).",
+            "done": false
+          }
+        ]
+      },
+      "guardrails": {
+        "repo_name": "EV_PNC_ocpi-emsp",
+        "python_files": 0,
+        "zero_python_ok": true,
+        "gitignore_guardrail": true,
+        "cve_scanned": true,
+        "cve_passed": true,
+        "images_total": 1,
+        "critical_count": 0,
+        "high_count": 0,
+        "kev_count": 0,
+        "blocking_count": 0
+      },
+      "local_found": true
+    },
+    {
+      "profile": {
+        "name": "EV_PNC_ocpi-model",
+        "domain": "EV Plug\u0026Charge",
+        "adm_phase": "Phase C (Data / Canonical)",
+        "bdat_layer": "Data + Application",
+        "target_stack": "Go 1.27 + Java 26",
+        "category": "ev-pnc",
+        "zero_python_required": true,
+        "guardrails": [
+          "ADR-0021 Zero-Python",
+          "Canonical Codegen"
+        ]
+      },
+      "backlog": {
+        "repo_name": "EV_PNC_ocpi-model",
+        "repo_path": "/Users/alicopur/.cache/zp-EV_PNC_ocpi-model",
+        "files": [
+          "BACKLOG.md",
+          "TODO.md"
+        ],
+        "open_count": 3,
+        "done_count": 8,
+        "stories": [
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed (Wave 1)",
+            "title": "**M-01 (Canonical OCPI Schema \u0026 Event Envelope)**: Extracted `schema/ocpi.schema.json` from pinned OCPI spec and authored `schema/events.schema.json` with `examples/**`.",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed (Wave 1)",
+            "title": "**ROA-MOD-01 (`ADR-0012 rev 0.4` Stack Alignment)**: Removed Kotlin generator and `generated/kotlin/**`; added `tools/gen_java.py` (Java 26 records/enums + Jackson `OcpiJson` + Gradle `build.gradle` `0.1.0` + `ConformanceTest.java`) and `tools/gen_go.py` (`generated/go/` + `conformance_test.go`).",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed (Wave 1)",
+            "title": "**ROA-MOD-02 (CI \u0026 Hygiene Gates)**: SHA-pinned `ci.yml`, pinned `auditor.yml` (`required-checks: \"review / verdict\"`), `review.yml`, `CLAUDE.md`, `.github/CODEOWNERS`, and `.gitignore` artifact guardrails.",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Next Waves (Wave 2–3)",
+            "title": "**ROA-MOD-03 (`P0-04`)**: Legal sign-off on CC BY-ND 4.0 structural extraction boundary (`x-ocpi-spec` metadata only).",
+            "done": false
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Next Waves (Wave 2–3)",
+            "title": "**ROA-MOD-04 (`ADR-0015`)**: Publish versioned Maven (`com.evpnc:ocpi-model`) and PyPI artifacts on tagged releases.",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_ocpi-model — Active TODO Checklist",
+            "title": "Consolidate `M-01` schema, examples, `CLAUDE.md`, and `.github/CODEOWNERS` onto `main`.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_ocpi-model — Active TODO Checklist",
+            "title": "Remove `generated/kotlin/**` and `tools/gen_kotlin.py` (`ADR-0012 rev 0.4`).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_ocpi-model — Active TODO Checklist",
+            "title": "Implement `tools/gen_java.py` + `generated/java/` (Java 26 + Jackson + JUnit 5 `ConformanceTest.java`).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_ocpi-model — Active TODO Checklist",
+            "title": "Implement `tools/gen_go.py` + `generated/go/` (`go test ./...` + `go vet ./...`).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_ocpi-model — Active TODO Checklist",
+            "title": "Verify `generated/python/` conformance tests and clean all build/cache directories.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_ocpi-model — Active TODO Checklist",
+            "title": "Wire `EV_PNC_infra-modules/packaging/change_rules.py` semver/ADR check into PR CI.",
+            "done": false
+          }
+        ]
+      },
+      "guardrails": {
+        "repo_name": "EV_PNC_ocpi-model",
+        "python_files": 0,
+        "zero_python_ok": true,
+        "gitignore_guardrail": true,
+        "cve_scanned": true,
+        "cve_passed": true,
+        "images_total": 0,
+        "critical_count": 0,
+        "high_count": 0,
+        "kev_count": 0,
+        "blocking_count": 0
+      },
+      "local_found": true
+    },
+    {
+      "profile": {
+        "name": "EV_PNC_payments",
+        "domain": "EV Plug\u0026Charge",
+        "adm_phase": "Phase C / G (Payments)",
+        "bdat_layer": "Business + App + Data",
+        "target_stack": "Java 26 + Gradle",
+        "category": "ev-pnc",
+        "zero_python_required": true,
+        "guardrails": [
+          "Payment Durable Outbox",
+          "AWAF REL04/05/06/09/11"
+        ]
+      },
+      "backlog": {
+        "repo_name": "EV_PNC_payments",
+        "repo_path": "/Users/alicopur/.cache/zp-EV_PNC_payments",
+        "files": [
+          "BACKLOG.md",
+          "TODO.md"
+        ],
+        "open_count": 2,
+        "done_count": 2,
+        "stories": [
+          {
+            "source": "BACKLOG.md",
+            "section": "EV_PNC_payments — Backlog",
+            "title": "**X-12 / PAY-01**: Orchestrated payment saga, `paymentId` idempotency, `ev.payment.payment-state-changed.v1` outbox, Java 26 + Boot 4.1.2.",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "EV_PNC_payments — Backlog",
+            "title": "**PAY-02**: Integrate Masterpass / PSP sandbox HTTP adapter with HSM partition (`TR-18`).",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_payments — TODO",
+            "title": "Pass Gradle tests, `check-no-build-artifacts.sh`, and `audit.py`.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_payments — TODO",
+            "title": "Wire live `ev.roaming.cdr-received.v1` Kafka consumer.",
+            "done": false
+          }
+        ]
+      },
+      "guardrails": {
+        "repo_name": "EV_PNC_payments",
+        "python_files": 0,
+        "zero_python_ok": true,
+        "gitignore_guardrail": true,
+        "cve_scanned": true,
+        "cve_passed": true,
+        "images_total": 1,
+        "critical_count": 0,
+        "high_count": 0,
+        "kev_count": 0,
+        "blocking_count": 0
+      },
+      "local_found": true
+    },
+    {
+      "profile": {
+        "name": "EV_PNC_pilot-analytics",
+        "domain": "EV Plug\u0026Charge",
+        "adm_phase": "Phase C / G (Analytics)",
+        "bdat_layer": "Data + Application",
+        "target_stack": "Java 26 + Spring Boot 4.1",
+        "category": "ev-pnc",
+        "zero_python_required": true,
+        "guardrails": [
+          "ADR-0021 Zero-Python",
+          "Hexagonal DDD"
+        ]
+      },
+      "backlog": {
+        "repo_name": "EV_PNC_pilot-analytics",
+        "repo_path": "/Users/alicopur/.cache/zp-EV_PNC_pilot-analytics",
+        "files": [
+          "BACKLOG.md",
+          "TODO.md"
+        ],
+        "open_count": 3,
+        "done_count": 9,
+        "stories": [
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed (Wave 1)",
+            "title": "**ANA-01 (`C-03`, `T-CP-16`, `CP-ACCESS-003`)**: Daily K1 \u0026 K1-H evidence counter CLI (`k1_count.py`) with sample datasets and gate evaluation.",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed (Wave 1)",
+            "title": "**ANA-02 (`CP-KPI-004`, `ADR-0013`)**: `privacy.py` rejecting email, TCKN, phone, VIN, IBAN, PAN, and raw GPS coordinates, plus spatial cell coarsening.",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed (Wave 1)",
+            "title": "**ANA-03 (`CP-KPI-002`)**: `assignment.py` deterministic HMAC-SHA256 `CONTROL` / `TREATMENT` enrolment split.",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed (Wave 1)",
+            "title": "**ANA-04 (`CP-PRICE-001..003`, `ADR-0006`)**: `price_sheet.py` TL/kWh guest price computation, 20% margin cap enforcement, and \u003e15% direct-card band audit.",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed (Wave 1)",
+            "title": "**ANA-05 (`T-CP-19`, `CP-KPI-001`, `C-02`)**: `kpis.py` (KPI-1..KPI-7 + Union-Find deduplication) and `dashboard.py` Go/No-Go exporter with stdlib `unittest` coverage.",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Next Waves (Wave 2–3)",
+            "title": "**ANA-06 (`C-14`)**: Connect batch KPI jobs to read the 14 Kafka topics / TimescaleDB snapshots in staging and verify yesterday-replay determinism.",
+            "done": false
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Next Waves (Wave 2–3)",
+            "title": "**ANA-07 (`X-09`)**: Run DPO privacy lint \u0026 erasure verification against sample exported pilot bundles.",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_pilot-analytics — Active TODO Checklist",
+            "title": "Consolidate `C-03` (`k1_count`), `CLAUDE.md`, and `.github/CODEOWNERS` onto `main`.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_pilot-analytics — Active TODO Checklist",
+            "title": "Implement `privacy.py`, `assignment.py`, `price_sheet.py`, `kpis.py`, and `dashboard.py` using Python stdlib only.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_pilot-analytics — Active TODO Checklist",
+            "title": "Convert tests to stdlib `unittest` and verify `PYTHONPATH=src PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tests -v`.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_pilot-analytics — Active TODO Checklist",
+            "title": "Update SHA-pinned `test.yml`, `auditor.yml` (`review / verdict`), `review.yml`, and `.gitignore` guardrails.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_pilot-analytics — Active TODO Checklist",
+            "title": "Wire scheduled daily batch runner against TimescaleDB / Kafka compacted snapshots in `EV_PNC_infra`.",
+            "done": false
+          }
+        ]
+      },
+      "guardrails": {
+        "repo_name": "EV_PNC_pilot-analytics",
+        "python_files": 0,
+        "zero_python_ok": true,
+        "gitignore_guardrail": true,
+        "cve_scanned": true,
+        "cve_passed": true,
+        "images_total": 0,
+        "critical_count": 0,
+        "high_count": 0,
+        "kev_count": 0,
+        "blocking_count": 0
+      },
+      "local_found": true
+    },
+    {
+      "profile": {
+        "name": "EV_PNC_planner",
+        "domain": "EV Plug\u0026Charge",
+        "adm_phase": "Phase C (Routing)",
+        "bdat_layer": "Application",
+        "target_stack": "Go 1.27",
+        "category": "ev-pnc",
+        "zero_python_required": true,
+        "guardrails": [
+          "golang:1.27.1-alpine",
+          "Zero-Python"
+        ]
+      },
+      "backlog": {
+        "repo_name": "EV_PNC_planner",
+        "repo_path": "/Users/alicopur/.cache/zp-EV_PNC_planner",
+        "files": [
+          "BACKLOG.md",
+          "TODO.md"
+        ],
+        "open_count": 2,
+        "done_count": 2,
+        "stories": [
+          {
+            "source": "BACKLOG.md",
+            "section": "EV_PNC_planner — Backlog",
+            "title": "**X-12 / PLN-01 (`ADR-0015`)**: Layered-DAG DP optimizer, brute-force oracle test, `ev.trip.*` outbox, `/v1/plan` HTTP service, non-root `Dockerfile`, SHA-pinned CI.",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "EV_PNC_planner — Backlog",
+            "title": "**PLN-02**: Wire live `ev.telemetry.evse-availability-changed.v1` and `ev.pricing.price-sheet-published.v1` Kafka consumers.",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_planner — TODO",
+            "title": "Verify `go vet`, `go test -race`, `check-no-build-artifacts.sh`, and `audit.py --strict-pinning true`.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_planner — TODO",
+            "title": "Benchmark 5-family 500 km re-plan p95 \u003c= 1 s (`X-10`).",
+            "done": false
+          }
+        ]
+      },
+      "guardrails": {
+        "repo_name": "EV_PNC_planner",
+        "python_files": 0,
+        "zero_python_ok": true,
+        "gitignore_guardrail": true,
+        "cve_scanned": true,
+        "cve_passed": true,
+        "images_total": 2,
+        "critical_count": 0,
+        "high_count": 0,
+        "kev_count": 0,
+        "blocking_count": 0
+      },
+      "local_found": true
+    },
+    {
+      "profile": {
+        "name": "EV_PNC_simulator",
+        "domain": "EV Plug\u0026Charge",
+        "adm_phase": "Phase D / G (Test Verification)",
+        "bdat_layer": "Application + Tech",
+        "target_stack": "Go 1.27 + Distroless",
+        "category": "ev-pnc",
+        "zero_python_required": true,
+        "guardrails": [
+          "ADR-0021 Zero-Python",
+          "Contract Driven Mock"
+        ]
+      },
+      "backlog": {
+        "repo_name": "EV_PNC_simulator",
+        "repo_path": "/Users/alicopur/.cache/zp-EV_PNC_simulator",
+        "files": [
+          "BACKLOG.md",
+          "TODO.md"
+        ],
+        "open_count": 3,
+        "done_count": 9,
+        "stories": [
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed (Wave 1)",
+            "title": "**SIM-01 (`H-03`)**: Contract-driven Hubject OICP 2.3 \u0026 OPCP 1.0 mock hub with schema validation, webhooks, and failure-injection rules.",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed (Wave 1)",
+            "title": "**SIM-02 (`H-04`)**: Contract-driven GIREVE OCPI 2.2.1 IOP \u0026 PNCP 1.2.0 webhook mock hub with eMSP driver and fixed wall-clock range test.",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed (Wave 1)",
+            "title": "**SIM-03 (`P1-04`, `cpo/`)**: OCPI 2.2.1 CPO simulator covering credentials, locations, tariffs, token authorization, session start/stop, CDR generation, and `/_mock/rules` fault injection.",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed (Wave 1)",
+            "title": "**SIM-04 (`CP-PNC-001`, `CP-PNC-002`, `iso15118/`)**: ISO 15118 EV/SECC Plug\u0026Charge handshake simulator with cert chain/CRL check and app/guest fallback options.",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed (Wave 1)",
+            "title": "**SIM-05 (`replay/`)**: Multi-stop İstanbul–Ankara corridor trip replay with failure-injection scenarios and reroute verification.",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Next Waves (Wave 2–3)",
+            "title": "**SIM-06 (`X-07`)**: Add Kafka redelivery/failure kit (duplicate, reorder, poison message, slow consumer) and header-printing debug consumer after `X-02`/`X-03`.",
+            "done": false
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Next Waves (Wave 2–3)",
+            "title": "**SIM-07 (`P1-05`)**: Wire `EV_PNC_simulator` container into the E2E Testcontainers harness alongside `EV_PNC_hub-gateway` and `EV_PNC_ocpi-emsp`.",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_simulator — Active TODO Checklist",
+            "title": "Consolidate `H-03`/`H-04` mocks, `CLAUDE.md`, and `.github/CODEOWNERS` onto `main`; remove stale `auditor-report.json`.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_simulator — Active TODO Checklist",
+            "title": "Implement `cpo/`, `iso15118/`, and `replay/` packages with unit \u0026 integration tests.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_simulator — Active TODO Checklist",
+            "title": "Fix wall-clock date flake in `tests/test_gireve_iop.py`.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_simulator — Active TODO Checklist",
+            "title": "Update SHA-pinned `ci.yml`, `auditor.yml` (`review / verdict`), `review.yml`, and `.gitignore` guardrails.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_simulator — Active TODO Checklist",
+            "title": "Add Kafka `X-07` redelivery and debug consumer suite once `X-02`/`X-03` Strimzi cluster lands.",
+            "done": false
+          }
+        ]
+      },
+      "guardrails": {
+        "repo_name": "EV_PNC_simulator",
+        "python_files": 0,
+        "zero_python_ok": true,
+        "gitignore_guardrail": true,
+        "cve_scanned": true,
+        "cve_passed": true,
+        "images_total": 2,
+        "critical_count": 0,
+        "high_count": 0,
+        "kev_count": 0,
+        "blocking_count": 0
+      },
+      "local_found": true
+    },
+    {
+      "profile": {
+        "name": "EV_PNC_telemetry",
+        "domain": "EV Plug\u0026Charge",
+        "adm_phase": "Phase C / D (Telemetry)",
+        "bdat_layer": "Data + Tech",
+        "target_stack": "Go 1.27",
+        "category": "ev-pnc",
+        "zero_python_required": true,
+        "guardrails": [
+          "OTel Traceparent",
+          "Zero-Python"
+        ]
+      },
+      "backlog": {
+        "repo_name": "EV_PNC_telemetry",
+        "repo_path": "/Users/alicopur/.cache/zp-EV_PNC_telemetry",
+        "files": [
+          "BACKLOG.md",
+          "TODO.md"
+        ],
+        "open_count": 4,
+        "done_count": 8,
+        "stories": [
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed (Wave 1)",
+            "title": "**TEL-01 (`C-01`, `T-CP-01`, `T-CP-02`)**: Versioned corridor route geometries (`M`, `A1`–`A4`) with SHA-256 manifests, cluster rules, and deterministic `cmd/corridor-index` CLI.",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed (Wave 1)",
+            "title": "**TEL-02 (`T-CP-10`, `CP-DATA-001`)**: `internal/ingest` live status \u0026 power ingestion enforcing the 15-minute freshness window (`LIVE` -\u003e `STALE`/`UNKNOWN`) and ADR-0010/0011 outbox events for `ev.telemetry.evse-availability-changed.v1`.",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed (Wave 1)",
+            "title": "**TEL-03 (`T-CP-11`, `CP-DATA-002`, `CP-DATA-003`, `CP-IDLE-004`)**: `internal/history` append-only fault/outage log, simultaneous-session power sharing capture, and weekday/hour/peak arrival profiles.",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed (Wave 1)",
+            "title": "**TEL-04 (`T-CP-12`, `CP-DATA-004`)**: `internal/epdk` reconciliation engine detecting missing stations, coordinate drift, power mismatches, and connector mismatches.",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed (Wave 1)",
+            "title": "**TEL-05 (`cmd/telemetryd`)**: Stdlib HTTP health, readiness, summary, ingest, and outbox service with pinned non-root `Dockerfile` and SHA-pinned Go CI.",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Next Waves (Wave 2–3)",
+            "title": "**TEL-06 (`C-02`, `X-06`)**: Wire PostgreSQL/TimescaleDB persistence, transactional outbox relay to Kafka, and shared `X-06` contract test once `X-02`/`X-03` land.",
+            "done": false
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Next Waves (Wave 2–3)",
+            "title": "**TEL-07 (`v1` Geometries)**: Replace draft `v0` corridor waypoints with routed road-network GeoJSON geometries (`v1`) after routing data source sign-off.",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_telemetry — Active TODO Checklist",
+            "title": "Consolidate `C-01` corridor index, `CLAUDE.md`, and `.github/CODEOWNERS` onto `main`.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_telemetry — Active TODO Checklist",
+            "title": "Implement `internal/ingest`, `internal/history`, `internal/epdk`, and `cmd/telemetryd` with zero external dependencies.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_telemetry — Active TODO Checklist",
+            "title": "Add pinned non-root `Dockerfile`, SHA-pinned `go.yml`, `auditor.yml` (`review / verdict`), `review.yml`, and artifact guardrails in `.gitignore`.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_telemetry — Active TODO Checklist",
+            "title": "Connect `internal/ingest` and `internal/history` to TimescaleDB/PostGIS storage and Kafka outbox relay after `X-02`/`X-03`.",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PNC_telemetry — Active TODO Checklist",
+            "title": "Schedule nightly `corridor-index` and weekly `epdk` reconciliation cron jobs in `EV_PNC_infra`.",
+            "done": false
+          }
+        ]
+      },
+      "guardrails": {
+        "repo_name": "EV_PNC_telemetry",
+        "python_files": 0,
+        "zero_python_ok": true,
+        "gitignore_guardrail": true,
+        "cve_scanned": true,
+        "cve_passed": true,
+        "images_total": 2,
+        "critical_count": 0,
+        "high_count": 0,
+        "kev_count": 0,
+        "blocking_count": 0
+      },
+      "local_found": true
+    },
+    {
+      "profile": {
+        "name": "EV_PnC_Consent_contracts",
+        "domain": "Consent Governance",
+        "adm_phase": "Phase C (Avro Contracts)",
+        "bdat_layer": "Data + Application",
+        "target_stack": "Java 26 + Avro 1.12",
+        "category": "consent",
+        "zero_python_required": true,
+        "guardrails": [
+          "Checkstyle maxWarnings=0",
+          "Zero-Python"
+        ]
+      },
+      "backlog": {
+        "repo_name": "EV_PnC_Consent_contracts",
+        "repo_path": "/Users/alicopur/.cache/zp-EV_PnC_Consent_contracts",
+        "files": [
+          "BACKLOG.md",
+          "TODO.md"
+        ],
+        "open_count": 3,
+        "done_count": 7,
+        "stories": [
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed (Wave 1)",
+            "title": "**CON-1 (`openapi/consent-v1.yaml`)**: OpenAPI 3.1.0 contract covering grants, receipts, PDP decisions, safeguards, notices, rights requests, and revocation propagation with RFC 9457 `ProblemDetails`.",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed (Wave 1)",
+            "title": "**CON-2 (`asyncapi/roaming-consent-events-v1.yaml`)**: AsyncAPI 3.0.0 contract covering `ev.consent.grant-changed.v1`, `ev.consent.grant-event-logged.v1`, `ev.consent.decision-logged.v1`, `ev.consent.safeguard-changed.v1`, `ev.consent.notice-published.v1`, `ev.consent.rights-request-changed.v1`, and `ev.consent.revocation-propagation.v1` with CloudEvents headers (`ADR-0010`) and pseudonymous/public classification (`ADR-0013`).",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed (Wave 1)",
+            "title": "**CON-3 (`schemas/*.schema.json`)**: JSON Schema Draft 2020-12 contracts for ISO/IEC TS 27560 consent receipts, fail-closed PDP decisions, and SHA-256 hash-chained audit records.",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed (Wave 1)",
+            "title": "**CON-4 (`scripts/validate-contracts.py`, `tests/test_contracts.py`, `.github/workflows/ci.yml`)**: Zero-dependency stdlib validator, unit test suite, and SHA-pinned CI workflow.",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Next Waves (Wave 2–3)",
+            "title": "**CON-5 (Apicurio Avro Codegen)**: Generate Java 26 DTOs/Avro bindings once Apicurio Schema Registry integration (`ADR-0010`) is enabled in Wave 2.",
+            "done": false
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Next Waves (Wave 2–3)",
+            "title": "**CON-6 (Consumer-Driven Contract Fixtures)**: Publish Pact/contract verification fixtures for `EV_PNC_ocpi-emsp` and `EV_PNC_hub-gateway`.",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PnC_Consent_contracts — Active TODO Checklist",
+            "title": "Validate `ev.consent.grant-changed.v1`, `ev.consent.grant-event-logged.v1`, and `ev.consent.decision-logged.v1` with CloudEvents headers in `scripts/validate-contracts.py` and `tests/test_contracts.py`.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PnC_Consent_contracts — Active TODO Checklist",
+            "title": "Add SHA-pinned `.github/workflows/ci.yml`, pinned `.github/workflows/auditor.yml`, `.github/CODEOWNERS`, and `CLAUDE.md`.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PnC_Consent_contracts — Active TODO Checklist",
+            "title": "Maintain artifact hygiene in `.gitignore` and pass `audit.py` + `check-no-build-artifacts.sh`.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PnC_Consent_contracts — Active TODO Checklist",
+            "title": "Wire Apicurio schema-registry compatibility check in CI when Apicurio staging instance is provisioned.",
+            "done": false
+          }
+        ]
+      },
+      "guardrails": {
+        "repo_name": "EV_PnC_Consent_contracts",
+        "python_files": 0,
+        "zero_python_ok": true,
+        "gitignore_guardrail": true,
+        "cve_scanned": true,
+        "cve_passed": true,
+        "images_total": 0,
+        "critical_count": 0,
+        "high_count": 0,
+        "kev_count": 0,
+        "blocking_count": 0
+      },
+      "local_found": true
+    },
+    {
+      "profile": {
+        "name": "EV_PnC_Consent_decision",
+        "domain": "Consent Governance",
+        "adm_phase": "Phase C (PDP Engine)",
+        "bdat_layer": "Application",
+        "target_stack": "Java 26 + Gradle",
+        "category": "consent",
+        "zero_python_required": true,
+        "guardrails": [
+          "Low-Latency PDP",
+          "Zero-Python"
+        ]
+      },
+      "backlog": {
+        "repo_name": "EV_PnC_Consent_decision",
+        "repo_path": "/Users/alicopur/.cache/zp-EV_PnC_Consent_decision",
+        "files": [
+          "BACKLOG.md",
+          "TODO.md"
+        ],
+        "open_count": 3,
+        "done_count": 7,
+        "stories": [
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed (Wave 1)",
+            "title": "**DEC-1 (CQRS Read Model \u0026 Bounded Cache)**: Implemented `GrantProjection`, `SafeguardProjection`, monotonic-version `ConsentReadModelStore`, and `BoundedDecisionCache` (LRU + TTL \u003c= 900s + immediate revocation invalidation).",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed (Wave 1)",
+            "title": "**DEC-2 (Fail-Closed Roaming PDP)**: Implemented `ConsentDecisionService` (`ALLOW`/`DENY`), `RC-SFG-001` KVKK safeguard check, `RC-GATE-003` category subset check, and virtual-thread async `ev.consent.decision-logged.v1` CloudEvents sink.",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed (Wave 1)",
+            "title": "**DEC-3 (HTTP API \u0026 Probes)**: Implemented `POST /v1/decisions:evaluate`, `POST /v1/projections/grants`, `POST /v1/projections/safeguards`, Actuator liveness/readiness probes, and `@RestControllerAdvice` RFC 9457 `ProblemDetail`.",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed (Wave 1)",
+            "title": "**DEC-4 (Verification \u0026 Governance)**: Added JUnit 5 + MockMvc tests including 2,000-eval `p95 \u003c= 50 ms` check (`RC-NFR-001`), Checkstyle (`maxWarnings = 0`), non-root `Dockerfile`, SHA-pinned `ci.yml`, `auditor.yml`, `CODEOWNERS`, `CLAUDE.md`, and `.gitignore` guardrails.",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Next Waves (Wave 2–3)",
+            "title": "**DEC-5 (Kafka Consumers \u0026 Producer)**: Bind Kafka consumer for `ev.consent.grant-changed.v1` / `ev.consent.safeguard-changed.v1` and Kafka producer for `ev.consent.decision-logged.v1`.",
+            "done": false
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Next Waves (Wave 2–3)",
+            "title": "**DEC-6 (Redis L2 Cache)**: Add distributed Redis L2 cache alongside local L1 `BoundedDecisionCache` with pub/sub revocation invalidation.",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PnC_Consent_decision — Active TODO Checklist",
+            "title": "Implement Java 26 + Spring Boot 4.1.2 Roaming PDP (`com.evpnc.consent.decision`) with zero Kotlin.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PnC_Consent_decision — Active TODO Checklist",
+            "title": "Verify `ConsentDecisionService`, MockMvc integration tests, Actuator probes, and 2,000-eval `p95 \u003c= 50 ms` test via `./gradlew clean check --no-daemon`.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PnC_Consent_decision — Active TODO Checklist",
+            "title": "Add SHA-pinned `.github/workflows/ci.yml`, pinned `.github/workflows/auditor.yml`, `.github/CODEOWNERS`, `CLAUDE.md`, non-root `Dockerfile`, and `.gitignore` guardrails.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PnC_Consent_decision — Active TODO Checklist",
+            "title": "Wire live Kafka consumer/producer adapters and Redis L2 cache in Wave 2.",
+            "done": false
+          }
+        ]
+      },
+      "guardrails": {
+        "repo_name": "EV_PnC_Consent_decision",
+        "python_files": 0,
+        "zero_python_ok": true,
+        "gitignore_guardrail": true,
+        "cve_scanned": true,
+        "cve_passed": true,
+        "images_total": 1,
+        "critical_count": 0,
+        "high_count": 0,
+        "kev_count": 0,
+        "blocking_count": 0
+      },
+      "local_found": true
+    },
+    {
+      "profile": {
+        "name": "EV_PnC_Consent_docs",
+        "domain": "Consent Governance",
+        "adm_phase": "Phase A / B (Governance)",
+        "bdat_layer": "Business + Data",
+        "target_stack": "Go 1.27",
+        "category": "consent",
+        "zero_python_required": true,
+        "guardrails": [
+          "ADR-0021 Zero-Python",
+          "Consent Audit Trail"
+        ]
+      },
+      "backlog": {
+        "repo_name": "EV_PnC_Consent_docs",
+        "repo_path": "/Users/alicopur/.cache/zp-EV_PnC_Consent_docs",
+        "files": [
+          "BACKLOG.md",
+          "TODO.md"
+        ],
+        "open_count": 2,
+        "done_count": 4,
+        "stories": [
+          {
+            "source": "BACKLOG.md",
+            "section": "EV_PnC_Consent_docs — Backlog",
+            "title": "**CDOC-01..04**: Consolidate boundary/repo plan, 31 `RC-*` specs, KVKK matrix, STRIDE, WAF review, ADRs `0001..0003`, `.puml` diagrams, and CI link validator.",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "EV_PnC_Consent_docs — Backlog",
+            "title": "**CDOC-05a (`TR-05`)**: Record Provisional Engineering Sign-Off for fail-closed `RC-SFG-001..003` cross-border safeguards (`compliance/tr-05-governance-signoff-record.md`).",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "EV_PnC_Consent_docs — Backlog",
+            "title": "**CDOC-05b (`TR-05` Pre-Prod Gate)**: Attach external DPO legal opinion \u0026 KVKK Board SCC filing docket numbers prior to enabling `prod` cross-border hub safeguards.",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PnC_Consent_docs — TODO",
+            "title": "Verify 31 `RC-*` specs, docs validator, `.gitignore` guardrails, and `audit.py`.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PnC_Consent_docs — TODO",
+            "title": "Record `TR-05` Provisional Engineering Sign-Off (`compliance/tr-05-governance-signoff-record.md`).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PnC_Consent_docs — TODO",
+            "title": "Register external DPO \u0026 KVKK Board SCC filing docket numbers before `prod` cross-border activation.",
+            "done": false
+          }
+        ]
+      },
+      "guardrails": {
+        "repo_name": "EV_PnC_Consent_docs",
+        "python_files": 0,
+        "zero_python_ok": true,
+        "gitignore_guardrail": true,
+        "cve_scanned": true,
+        "cve_passed": true,
+        "images_total": 0,
+        "critical_count": 0,
+        "high_count": 0,
+        "kev_count": 0,
+        "blocking_count": 0
+      },
+      "local_found": true
+    },
+    {
+      "profile": {
+        "name": "EV_PnC_Consent_infra",
+        "domain": "Consent Governance",
+        "adm_phase": "Phase D (Consent Infra)",
+        "bdat_layer": "Technology",
+        "target_stack": "Go 1.27 + IaC",
+        "category": "consent",
+        "zero_python_required": true,
+        "guardrails": [
+          "ADR-0021 Zero-Python",
+          "AWAF Security"
+        ]
+      },
+      "backlog": {
+        "repo_name": "EV_PnC_Consent_infra",
+        "repo_path": "/Users/alicopur/.cache/zp-EV_PnC_Consent_infra",
+        "files": [
+          "BACKLOG.md",
+          "TODO.md"
+        ],
+        "open_count": 2,
+        "done_count": 2,
+        "stories": [
+          {
+            "source": "BACKLOG.md",
+            "section": "EV_PnC_Consent_infra — Backlog",
+            "title": "**CINF-01..03**: Wire `dev/test/preprod/prod` stacks, WORM lock, Helm/ArgoCD, DR runbook, and SHA-pinned CI.",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "EV_PnC_Consent_infra — Backlog",
+            "title": "**CINF-04 (`P1-02`)**: Execute live dual-DC failover drill.",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PnC_Consent_infra — TODO",
+            "title": "Verify all 4 env stacks, `.gitignore` guardrails, and `audit.py --public false`.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PnC_Consent_infra — TODO",
+            "title": "Bind cloud provider state backend after `P1-02`.",
+            "done": false
+          }
+        ]
+      },
+      "guardrails": {
+        "repo_name": "EV_PnC_Consent_infra",
+        "python_files": 0,
+        "zero_python_ok": true,
+        "gitignore_guardrail": true,
+        "cve_scanned": true,
+        "cve_passed": true,
+        "images_total": 0,
+        "critical_count": 0,
+        "high_count": 0,
+        "kev_count": 0,
+        "blocking_count": 0
+      },
+      "local_found": true
+    },
+    {
+      "profile": {
+        "name": "EV_PnC_Consent_registry",
+        "domain": "Consent Governance",
+        "adm_phase": "Phase C (Registry)",
+        "bdat_layer": "Data + Application",
+        "target_stack": "Java 26 + Gradle",
+        "category": "consent",
+        "zero_python_required": true,
+        "guardrails": [
+          "Consent Ledger",
+          "Zero-Python"
+        ]
+      },
+      "backlog": {
+        "repo_name": "EV_PnC_Consent_registry",
+        "repo_path": "/Users/alicopur/.cache/zp-EV_PnC_Consent_registry",
+        "files": [
+          "BACKLOG.md",
+          "TODO.md"
+        ],
+        "open_count": 4,
+        "done_count": 6,
+        "stories": [
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed (Wave 1)",
+            "title": "**CON-3 (Modular Monolith Core)**: Implemented `tenancy`, `catalogue`, `safeguards`, `notices`, `grants`, `receipts`, `decision`, `rights`, and `propagation` modules with Checkstyle (`maxWarnings = 0`) and JUnit 5 integration/unit tests.",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed (Wave 1)",
+            "title": "**CON-3b (Java 26 \u0026 Governance Upgrade)**: Upgraded Gradle toolchain to Java 26 (`ADR-0012 rev 0.4`) on Spring Boot 4.1.2, added non-root `Dockerfile`, SHA-pinned `.github/workflows/ci.yml`, `.github/workflows/auditor.yml`, `.github/CODEOWNERS`, `CLAUDE.md`, and artifact guardrails.",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Next Waves (Wave 2–3)",
+            "title": "**CON-7 (PostgreSQL + Flyway Persistence)**: Replace in-memory repositories with Spring Data JDBC + PostgreSQL tenant-scoped schemas.",
+            "done": false
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Next Waves (Wave 2–3)",
+            "title": "**CON-8 (Transactional Outbox \u0026 Kafka Relay)**: Emit `ev.consent.grant-changed.v1`, `ev.consent.grant-event-logged.v1`, `ev.consent.safeguard-changed.v1`, `ev.consent.notice-published.v1`, `ev.consent.rights-request-changed.v1`, and `ev.consent.revocation-propagation.v1` via outbox.",
+            "done": false
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Next Waves (Wave 2–3)",
+            "title": "**CON-9 (HSM/KMS Receipt Signing)**: Replace local ES256 keypair with HSM/KMS signing adapter for `RC-REC-001`.",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PnC_Consent_registry — Active TODO Checklist",
+            "title": "Bring `origin/feat/con-3-walking-skeleton` modules onto `main` without committing.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PnC_Consent_registry — Active TODO Checklist",
+            "title": "Upgrade `build.gradle` toolchain to `JavaLanguageVersion.of(26)` with Spring Boot `4.1.2` and zero Kotlin.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PnC_Consent_registry — Active TODO Checklist",
+            "title": "Add SHA-pinned `.github/workflows/ci.yml`, pinned `.github/workflows/auditor.yml`, `.github/CODEOWNERS`, `CLAUDE.md`, non-root `Dockerfile`, and `.gitignore` guardrails.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PnC_Consent_registry — Active TODO Checklist",
+            "title": "Verify `./gradlew clean check --no-daemon` passes 100% green and clean `.gradle`/`build` afterwards.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PnC_Consent_registry — Active TODO Checklist",
+            "title": "Wire Flyway + PostgreSQL repositories and Kafka outbox publisher in Wave 2.",
+            "done": false
+          }
+        ]
+      },
+      "guardrails": {
+        "repo_name": "EV_PnC_Consent_registry",
+        "python_files": 0,
+        "zero_python_ok": true,
+        "gitignore_guardrail": true,
+        "cve_scanned": true,
+        "cve_passed": true,
+        "images_total": 1,
+        "critical_count": 0,
+        "high_count": 0,
+        "kev_count": 0,
+        "blocking_count": 0
+      },
+      "local_found": true
+    },
+    {
+      "profile": {
+        "name": "EV_PnC_Consent_testkit",
+        "domain": "Consent Governance",
+        "adm_phase": "Phase G (Conformance)",
+        "bdat_layer": "Technology",
+        "target_stack": "Java 26 + Gradle",
+        "category": "consent",
+        "zero_python_required": true,
+        "guardrails": [
+          "Conformance Suite",
+          "Zero-Python"
+        ]
+      },
+      "backlog": {
+        "repo_name": "EV_PnC_Consent_testkit",
+        "repo_path": "/Users/alicopur/.cache/zp-EV_PnC_Consent_testkit",
+        "files": [
+          "BACKLOG.md",
+          "TODO.md"
+        ],
+        "open_count": 3,
+        "done_count": 8,
+        "stories": [
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed (Wave 1)",
+            "title": "**TK-1 (Gherkin Conformance Suite)**: Authored 4 `.feature` files under `features/` covering all 31 `RC-*` invariants (`consent_lifecycle`, `roaming_decision_gate`, `revocation_propagation_sla \u003c= 15 min`, `data_subject_rights`) executed by Java 26 JUnit 5 `GherkinConformanceTest`.",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed (Wave 1)",
+            "title": "**TK-2 (Contract Parity Verification)**: Implemented `ContractParityTest` verifying `EV_PnC_Consent_contracts` OpenAPI/AsyncAPI/JSON Schema parity (`ev.consent.grant-changed.v1`, `ev.consent.grant-event-logged.v1`, `ev.consent.decision-logged.v1`, CloudEvents headers).",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed (Wave 1)",
+            "title": "**TK-3 (k6 PDP Load Script)**: Implemented `load/pdp-load.k6.js` ramping `1,000 -\u003e 2,000 req/s` with `p(95)\u003c50` threshold (`RC-NFR-001`).",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed (Wave 1)",
+            "title": "**TK-4 (CI \u0026 Repo Hygiene)**: Added SHA-pinned `.github/workflows/ci.yml`, pinned `auditor.yml`, `CODEOWNERS`, `CLAUDE.md`, Checkstyle (`maxWarnings = 0`), and `.gitignore` guardrails.",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Next Waves (Wave 2–3)",
+            "title": "**TK-5 (Live Ephemeral Namespace E2E)**: Run Gherkin conformance scenarios against deployed `registry`, `decision`, Kafka, and `EV_PNC_simulator` hub mocks in Kubernetes staging.",
+            "done": false
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Next Waves (Wave 2–3)",
+            "title": "**TK-6 (DAST \u0026 Dependency Scan)**: Integrate OWASP ZAP baseline scan in nightly CI pipeline.",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PnC_Consent_testkit — Active TODO Checklist",
+            "title": "Author 4 Gherkin `.feature` files under `features/` covering all 31 `RC-*` invariants.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PnC_Consent_testkit — Active TODO Checklist",
+            "title": "Build Java 26 Gradle JUnit 5 conformance runner (`GherkinConformanceTest`) and contract parity check (`ContractParityTest`) with zero Kotlin.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PnC_Consent_testkit — Active TODO Checklist",
+            "title": "Add `load/pdp-load.k6.js` (`1,000 -\u003e 2,000 req/s`, `p(95)\u003c50`).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PnC_Consent_testkit — Active TODO Checklist",
+            "title": "Verify `./gradlew clean check --no-daemon` passes 100% green and clean `.gradle`/`build` afterwards.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "EV_PnC_Consent_testkit — Active TODO Checklist",
+            "title": "Wire live Testcontainers / ephemeral K8s target mode in Wave 2.",
+            "done": false
+          }
+        ]
+      },
+      "guardrails": {
+        "repo_name": "EV_PnC_Consent_testkit",
+        "python_files": 0,
+        "zero_python_ok": true,
+        "gitignore_guardrail": true,
+        "cve_scanned": true,
+        "cve_passed": true,
+        "images_total": 0,
+        "critical_count": 0,
+        "high_count": 0,
+        "kev_count": 0,
+        "blocking_count": 0
+      },
+      "local_found": true
+    },
+    {
+      "profile": {
+        "name": "OPF-Agentive-Platform",
+        "domain": "Open Finance (OPF)",
+        "adm_phase": "Phase B / C / D",
+        "bdat_layer": "B+D+A+T",
+        "target_stack": "Java + Spring + Temporal + Kafka",
+        "category": "fintech",
+        "zero_python_required": false,
+        "guardrails": [
+          "redis:8.4.0-alpine",
+          "mongo:8.2.4"
+        ]
+      },
+      "backlog": {
+        "repo_name": "OPF-Agentive-Platform",
+        "repo_path": "/Users/alicopur/.cache/zp-OPF-Agentive-Platform",
+        "files": [
+          "BACKLOG.md",
+          "TODO.md"
+        ],
+        "open_count": 5,
+        "done_count": 12,
+        "stories": [
+          {
+            "source": "TODO.md",
+            "section": "P0 — Build Baseline, Guardrails \u0026 Security Boundary",
+            "title": "Create root aggregator `pom.xml` (`cognitive-layer`, `ai-patterns`, `mediator-layer`, `anti-corruption-layer`, `identity-access/party-data-service`, `opf-nebras-java-sdk`).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "P0 — Build Baseline, Guardrails \u0026 Security Boundary",
+            "title": "Configure all 6 modules for Java 26 JVM runtime (`21` bytecode target), ByteBuddy `1.17.5`, and JaCoCo `0.8.15`.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "P0 — Build Baseline, Guardrails \u0026 Security Boundary",
+            "title": "Append compile/runtime artifact guardrails to `.gitignore` and add `opf-nebras-mcp-server/.gitignore`.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "P0 — Build Baseline, Guardrails \u0026 Security Boundary",
+            "title": "Introduce `FetchAccountsUseCase` \u0026 `OpenFinanceWorkflowPort` so `OpenFinanceController` no longer queries an unstarted workflow stub (`OPF2-US-008`).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "P0 — Build Baseline, Guardrails \u0026 Security Boundary",
+            "title": "Implement Spring Security OAuth2 resource-server validation, scope checks, consent state transitions, and DPoP verification in `party-data-service` (`OPF2-US-009`).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "P1 — Data Model, Mediator/ACL \u0026 Portal Integration",
+            "title": "Replace `MongoRepository\u003cObject, String\u003e` with typed documents (`ConsentDocument`, `TppApplicationDocument`, `PartyProfileDocument`) (`OPF2-US-005`).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "P1 — Data Model, Mediator/ACL \u0026 Portal Integration",
+            "title": "Implement real PII masking/tokenization port (`DataSanitizerPort` + extended `Agent3Scoper`) (`OPF2-US-007`).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "P1 — Data Model, Mediator/ACL \u0026 Portal Integration",
+            "title": "Implement `pgvector` semantic-cache adapter (`OPF2-US-006`).",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "P1 — Data Model, Mediator/ACL \u0026 Portal Integration",
+            "title": "Implement transactional outbox (`PaymentCommand`, `OutboxEvent`, `PaymentCommandService`) in `mediator-layer` and replace `FinacleAdapter` placeholder string return with typed `CoreBankingRequest`/`CoreBankingResponse` + XML mapper (`OPF2-US-010`).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "P1 — Data Model, Mediator/ACL \u0026 Portal Integration",
+            "title": "Configure environment-driven WebSocket URLs and unify React/Vite vs Next.js portal routes (`OPF2-US-011`).",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "P1 — Data Model, Mediator/ACL \u0026 Portal Integration",
+            "title": "Wire `opf-nebras-java-sdk` to injectable `NebrasTransportPort` (`HttpNebrasTransportAdapter`) and `DpopProofProviderPort` (`OPF2-US-012`).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "P1 — Data Model, Mediator/ACL \u0026 Portal Integration",
+            "title": "Wire `opf-nebras-mcp-server` to live backend gateway calls (`OPF2-US-012` MCP follow-up).",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "P2 — Documentation, Diagrams \u0026 Infrastructure Hardening",
+            "title": "Fix broken `com/xbank/harness/...` paths in `ai-patterns/src/main/resources/scrum-business.md` (`OPF2-US-004`).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "P2 — Documentation, Diagrams \u0026 Infrastructure Hardening",
+            "title": "Fix `docs/diagrams/nebras_sdk_class_v2.puml` to match `NebrasClient.java`, add `docs/diagrams/README.md`, and add `docs/diagrams/togaf_adm_cycle_v2.puml` (`OPF2-US-016`).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "P2 — Documentation, Diagrams \u0026 Infrastructure Hardening",
+            "title": "Clarify Implemented vs Target-State boundaries across `docs/*_v2.md` and `README.md` (`OPF2-US-003`).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "P2 — Documentation, Diagrams \u0026 Infrastructure Hardening",
+            "title": "Fix EKS-vs-ROSA naming in `infrastructure/terraform/main.tf`, Kafka Zookeeper/KRaft in `infrastructure/openshift/`, and sandbox secret injection (`OPF2-US-013`, `OPF2-US-014`).",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "P2 — Documentation, Diagrams \u0026 Infrastructure Hardening",
+            "title": "Upgrade Spring Boot `3.2.x` -\u003e `4.1.x` for native `--release 26` classfiles (`OPF2-US-015`).",
+            "done": false
+          }
+        ]
+      },
+      "guardrails": {
+        "repo_name": "OPF-Agentive-Platform",
+        "python_files": 0,
+        "zero_python_ok": true,
+        "gitignore_guardrail": true,
+        "cve_scanned": true,
+        "cve_passed": true,
+        "images_total": 16,
+        "critical_count": 0,
+        "high_count": 58,
+        "kev_count": 0,
+        "blocking_count": 0
+      },
+      "local_found": true
+    },
+    {
+      "profile": {
+        "name": "OPF-Agentive-Platform-V3",
+        "domain": "Open Finance (OPF)",
+        "adm_phase": "Phase B / C / D",
+        "bdat_layer": "B+D+A+T",
+        "target_stack": "Java + Spring + Temporal + Kafka",
+        "category": "fintech",
+        "zero_python_required": false,
+        "guardrails": [
+          "redis:8.4.0-alpine",
+          "mongo:8.2.4"
+        ]
+      },
+      "backlog": {
+        "repo_name": "OPF-Agentive-Platform-V3",
+        "repo_path": "/Users/alicopur/.cache/zp-OPF-Agentive-Platform-V3",
+        "files": [
+          "BACKLOG.md",
+          "TODO.md"
+        ],
+        "open_count": 8,
+        "done_count": 9,
+        "stories": [
+          {
+            "source": "TODO.md",
+            "section": "P0 — Security Boundary, AI Data Protection \u0026 Consent Persistence",
+            "title": "Implement Spring Security OAuth2 resource-server configuration (`ApiSecurityConfig`, `JwtClaimAuthorizationManager`).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "P0 — Security Boundary, AI Data Protection \u0026 Consent Persistence",
+            "title": "Add first-pass regex sanitizer (`AiDataSanitizer`), Kafka/WebSocket payload scrubbing, and 10-role `AgentFteCatalog`.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "P0 — Security Boundary, AI Data Protection \u0026 Consent Persistence",
+            "title": "Replace mock SCA status and Keycloak credentials with `ConsentManagementService` and `IdpClientProvisioningPort`.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "P0 — Security Boundary, AI Data Protection \u0026 Consent Persistence",
+            "title": "Add root aggregator `pom.xml`, align 6 modules on Java 26 JVM (`21` bytecode target) + ByteBuddy `1.17.5` + JaCoCo `0.8.15`, and add `.gitignore` artifact guardrails.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "P0 — Security Boundary, AI Data Protection \u0026 Consent Persistence",
+            "title": "Add server-side DPoP proof validation (`DpopProofValidator`, `OPF3-US-011`).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "P0 — Security Boundary, AI Data Protection \u0026 Consent Persistence",
+            "title": "Add mTLS enforcement across Kong \u0026 mesh boundaries (`OPF3-US-017`).",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "P0 — Security Boundary, AI Data Protection \u0026 Consent Persistence",
+            "title": "Replace untyped `PartyDataMongoRepository` and add typed MongoDB documents, indexes, and conditional adapters for Consent, TPP \u0026 Party (`OPF3-US-006`).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "P0 — Security Boundary, AI Data Protection \u0026 Consent Persistence",
+            "title": "Replace regex-only sanitization with structured JSON field classification + irreversible token reconstruction map + regression corpus (`OPF3-US-007`, `OPF3-US-008`).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "P0 — Security Boundary, AI Data Protection \u0026 Consent Persistence",
+            "title": "Add Keycloak Admin API integration test and OpenAPI validation in CI (`OPF3-US-012`).",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "P1 — Kong API Platform, Mediator/ACL Resilience \u0026 Observability",
+            "title": "Split Kong routes by API family and add TPP quotas, spike arrest, replay protection, and correlation audit logs (`OPF3-US-016`).",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "P1 — Kong API Platform, Mediator/ACL Resilience \u0026 Observability",
+            "title": "Implement `mediator-layer` transactional outbox, Kafka retry/DLQ/idempotency, and typed BaaS/Finacle ACL adapters (`OPF3-US-013`, `OPF3-US-014`).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "P1 — Kong API Platform, Mediator/ACL Resilience \u0026 Observability",
+            "title": "Register Temporal workers, add PDB/HPA/NetworkPolicies, and document DR/BCP runbooks (`OPF3-US-018`).",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "P1 — Kong API Platform, Mediator/ACL Resilience \u0026 Observability",
+            "title": "Add OpenTelemetry tracing, SLO/SLI baselines, runtime log redaction tests, and CAB/ARB evidence packs (`OPF3-US-019`).",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "P1 — Kong API Platform, Mediator/ACL Resilience \u0026 Observability",
+            "title": "Replace mock Vault tokens and wire `opf-nebras-java-sdk` / `opf-nebras-mcp-server` / portal UIs to live routes (`OPF3-US-004`, `OPF3-US-015`).",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "P2 — Governance, Diagrams \u0026 Toolchain Modernization",
+            "title": "Fix `ai-patterns/src/main/resources/scrum-business.md` legacy paths and create TOGAF ADM review + diagram (`OPF3-US-005`, `OPF3-US-020`).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "P2 — Governance, Diagrams \u0026 Toolchain Modernization",
+            "title": "Create ADR registry, ArchUnit boundary tests, threat models, CI build/IaC/scan workflows, and release checklist (`OPF3-US-003`, `OPF3-US-021`).",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "P2 — Governance, Diagrams \u0026 Toolchain Modernization",
+            "title": "Upgrade Spring Boot `3.2.x` -\u003e `4.1.x` for native `--release 26` classfiles (`OPF3-US-022`).",
+            "done": false
+          }
+        ]
+      },
+      "guardrails": {
+        "repo_name": "OPF-Agentive-Platform-V3",
+        "python_files": 2,
+        "zero_python_ok": true,
+        "gitignore_guardrail": true,
+        "cve_scanned": true,
+        "cve_passed": true,
+        "images_total": 16,
+        "critical_count": 0,
+        "high_count": 58,
+        "kev_count": 0,
+        "blocking_count": 0
+      },
+      "local_found": true
+    },
+    {
+      "profile": {
+        "name": "OPF_Agentive_Platform_V4",
+        "domain": "Open Finance (OPF)",
+        "adm_phase": "Phase B / C / D",
+        "bdat_layer": "B+D+A+T",
+        "target_stack": "Java + Spring + Temporal + Kafka",
+        "category": "fintech",
+        "zero_python_required": false,
+        "guardrails": [
+          "redis:8.4.0-alpine",
+          "mongo:8.2.4"
+        ]
+      },
+      "backlog": {
+        "repo_name": "OPF_Agentive_Platform_V4",
+        "repo_path": "/Users/alicopur/.cache/zp-OPF_Agentive_Platform_V4",
+        "files": [
+          "BACKLOG.md",
+          "TODO.md"
+        ],
+        "open_count": 13,
+        "done_count": 10,
+        "stories": [
+          {
+            "source": "TODO.md",
+            "section": "Baseline Hygiene \u0026 Toolchain (`Done` for ADM Review)",
+            "title": "Append comprehensive compile/runtime artifact guardrails to `.gitignore` and add `opf-nebras-mcp-server/.gitignore`.",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "Baseline Hygiene \u0026 Toolchain (`Done` for ADM Review)",
+            "title": "Validate all 6 Java modules (`mvn verify`) on Java 26 JVM runtime (`21` bytecode target for Spring Boot 3.2.x ASM compatibility) with ByteBuddy `1.17.5` and JaCoCo `0.8.15` (86% gate active on `cognitive-layer`, `anti-corruption-layer`, `opf-nebras-java-sdk`).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "Baseline Hygiene \u0026 Toolchain (`Done` for ADM Review)",
+            "title": "Create TOGAF 10 ADM Cycle review (`docs/togaf_adm_cycle_review_v4.md`), [`BACKLOG.md`](BACKLOG.md), [`TODO.md`](TODO.md), and `docs/diagrams/togaf_adm_cycle_v4.puml` (SVG + PNG).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "Wave 1 — P0 Regulated Production Blockers (`#1`–`#3`)",
+            "title": "Add server-side DPoP proof validation (`DpopProofValidator` + `DpopProofValidatorTest` in `identity-access/party-data-service`) (`#1`).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "Wave 1 — P0 Regulated Production Blockers (`#1`–`#3`)",
+            "title": "Add mTLS enforcement at Kong/mesh and CAAP/FAPI2 executable CI tests (`#1`).",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "Wave 1 — P0 Regulated Production Blockers (`#1`–`#3`)",
+            "title": "Replace placeholder principal resolution in `FetchAccountsService` with hexagonal `PrincipalResolverPort` + `JwtPrincipalResolverAdapter` (`#1`).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "Wave 1 — P0 Regulated Production Blockers (`#1`–`#3`)",
+            "title": "Extend TPP, LFI, customer, operator, and Agent-FTE identity separation across remaining gateways and services (`#1`).",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "Wave 1 — P0 Regulated Production Blockers (`#1`–`#3`)",
+            "title": "Replace regex-only sanitization with structured JSON field classification (`StructuredOpenFinanceSanitizer`) + irreversible token mapping (`PiiTokenVault`) + security regression corpus (`AiSecurityRegressionCorpusTest`) (`#2`).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "Wave 1 — P0 Regulated Production Blockers (`#1`–`#3`)",
+            "title": "Extend `ProbabilisticToDeterministicSandwich` into MCP tool execution, schema validation, and memory-write admission (`#2`).",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "Wave 1 — P0 Regulated Production Blockers (`#1`–`#3`)",
+            "title": "Add typed MongoDB documents \u0026 indexes (`PartyProfileDocument`, `ConsentDocument`, `TppApplicationDocument`) and conditional MongoDB adapters for consent and TPP repositories (`#3`).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "Wave 1 — P0 Regulated Production Blockers (`#1`–`#3`)",
+            "title": "Add Keycloak Admin API integration tests and run automated OpenAPI validation in CI (`#3`).",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "Wave 2 — P1 Platform Resilience, Economics, ACL \u0026 Observability (`#4`–`#11`)",
+            "title": "Split Kong routes, enforce TPP quotas/replay protection, and standardize developer portal + error envelopes (`#4`).",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "Wave 2 — P1 Platform Resilience, Economics, ACL \u0026 Observability (`#4`–`#11`)",
+            "title": "Implement hexagonal `mediator-layer` transactional outbox, idempotency deduplication, retry/DLQ transitions, and 86% JaCoCo `0.8.15` gate (`#5`).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "Wave 2 — P1 Platform Resilience, Economics, ACL \u0026 Observability (`#4`–`#11`)",
+            "title": "Wire live Kafka consumer retry/DLQ broker config and Temporal compensation paths (`#5`).",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "Wave 2 — P1 Platform Resilience, Economics, ACL \u0026 Observability (`#4`–`#11`)",
+            "title": "Add PDB/HPA/NetworkPolicies, DR/BCP runbooks, and JVM sizing/thread/GC guidance per microservice HLD/LLD (`#6`, `#10`).",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "Wave 2 — P1 Platform Resilience, Economics, ACL \u0026 Observability (`#4`–`#11`)",
+            "title": "Add OpenTelemetry tracing, model-route SLOs, runtime log redaction tests, and CAB/ARB evidence pack automation (`#7`).",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "Wave 2 — P1 Platform Resilience, Economics, ACL \u0026 Observability (`#4`–`#11`)",
+            "title": "Make `FteCostOptimizer` budget decrements concurrency-safe (`ReentrantLock` per role) and add stateless `PromptOptimizationPolicy` with deterministic fallback templates (`#8`).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "Wave 2 — P1 Platform Resilience, Economics, ACL \u0026 Observability (`#4`–`#11`)",
+            "title": "Replace `InMemorySemanticCacheStore` with `pgvector`, capture real model tokens, and test MCP contracts (`#8`).",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "Wave 2 — P1 Platform Resilience, Economics, ACL \u0026 Observability (`#4`–`#11`)",
+            "title": "Implement second typed DDD/hexagonal BaaS ACL slice for provider payment submission (`ProviderPaymentAclController`, `ProviderPaymentService`, `BaaSProviderPaymentAdapter`) (`#9`).",
+            "done": true
+          },
+          {
+            "source": "TODO.md",
+            "section": "Wave 2 — P1 Platform Resilience, Economics, ACL \u0026 Observability (`#4`–`#11`)",
+            "title": "Extend DDD/hexagonal BaaS ACL slices to loan, entitlement, and risk APIs (`#9`).",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "Wave 2 — P1 Platform Resilience, Economics, ACL \u0026 Observability (`#4`–`#11`)",
+            "title": "Connect Jira HITL ledger, Slack notifications, and Confluence evidence publication adapters (`#11`).",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "Wave 3 — P2 Quality Scale-Out \u0026 Native Java 26 Bytecode (`#12`)",
+            "title": "Extend 86% JaCoCo coverage gate to `ai-patterns` and `identity-access` (`mediator-layer` gated at 98.45%), and add formal threat models (`#12`).",
+            "done": false
+          },
+          {
+            "source": "TODO.md",
+            "section": "Wave 3 — P2 Quality Scale-Out \u0026 Native Java 26 Bytecode (`#12`)",
+            "title": "Upgrade Spring Boot `3.2.x` -\u003e `4.1.x` (Spring Framework 7) for native `--release 26` classfiles (`OPF4-US-014`).",
+            "done": false
+          }
+        ]
+      },
+      "guardrails": {
+        "repo_name": "OPF_Agentive_Platform_V4",
+        "python_files": 3,
+        "zero_python_ok": true,
+        "gitignore_guardrail": true,
+        "cve_scanned": true,
+        "cve_passed": true,
+        "images_total": 16,
+        "critical_count": 0,
+        "high_count": 58,
+        "kev_count": 0,
+        "blocking_count": 0
+      },
+      "local_found": true
+    },
+    {
+      "profile": {
+        "name": "cvedetector",
+        "domain": "DevSecOps Governance",
+        "adm_phase": "Phase G / H (Security Gate)",
+        "bdat_layer": "Technology",
+        "target_stack": "Go 1.27 + NVD/OSV/KEV",
+        "category": "governance",
+        "zero_python_required": true,
+        "guardrails": [
+          "Pre-Push CVE Gate",
+          "KRaft/Zero-Python"
+        ]
+      },
+      "backlog": {
+        "repo_name": "cvedetector",
+        "repo_path": "/Users/alicopur/.cache/zp-cvedetector",
+        "files": null,
+        "open_count": 0,
+        "done_count": 0
+      },
+      "guardrails": {
+        "repo_name": "cvedetector",
+        "python_files": 0,
+        "zero_python_ok": true,
+        "gitignore_guardrail": true,
+        "cve_scanned": true,
+        "cve_passed": true,
+        "images_total": 7,
+        "critical_count": 0,
+        "high_count": 0,
+        "kev_count": 0,
+        "blocking_count": 0
+      },
+      "local_found": true
+    },
+    {
+      "profile": {
+        "name": "daily-ev-news-agent",
+        "domain": "News \u0026 Intelligence",
+        "adm_phase": "Phase C / D (Agentic Pipeline)",
+        "bdat_layer": "Data + Application",
+        "target_stack": "Node.js 24 TS + Mongo 8.2.4 + Redis 8.4",
+        "category": "news",
+        "zero_python_required": false,
+        "guardrails": [
+          "node:24.22.1",
+          "Zero :latest",
+          "Redis Sentinel"
+        ]
+      },
+      "backlog": {
+        "repo_name": "daily-ev-news-agent",
+        "repo_path": "/Users/alicopur/.cache/zp-daily-ev-news-agent",
+        "files": [
+          "BACKLOG.md"
+        ],
+        "open_count": 0,
+        "done_count": 0
+      },
+      "guardrails": {
+        "repo_name": "daily-ev-news-agent",
+        "python_files": 0,
+        "zero_python_ok": true,
+        "gitignore_guardrail": true,
+        "cve_scanned": true,
+        "cve_passed": true,
+        "images_total": 31,
+        "critical_count": 0,
+        "high_count": 161,
+        "kev_count": 0,
+        "blocking_count": 0
+      },
+      "local_found": true
+    },
+    {
+      "profile": {
+        "name": "daily-ev-news-serverless-go",
+        "domain": "News \u0026 Intelligence",
+        "adm_phase": "Phase D (Serverless)",
+        "bdat_layer": "Application + Tech",
+        "target_stack": "Go 1.27 + AWS Lambda",
+        "category": "news",
+        "zero_python_required": false,
+        "guardrails": [
+          "Go Runtime",
+          "AWAF Cost \u0026 Reliability"
+        ]
+      },
+      "backlog": {
+        "repo_name": "daily-ev-news-serverless-go",
+        "repo_path": "/Users/alicopur/.cache/zp-daily-ev-news-serverless-go",
+        "files": null,
+        "open_count": 0,
+        "done_count": 0
+      },
+      "guardrails": {
+        "repo_name": "daily-ev-news-serverless-go",
+        "python_files": 7,
+        "zero_python_ok": true,
+        "gitignore_guardrail": false,
+        "cve_scanned": true,
+        "cve_passed": true,
+        "images_total": 0,
+        "critical_count": 0,
+        "high_count": 0,
+        "kev_count": 0,
+        "blocking_count": 0,
+        "notes": [
+          "Missing artifact guardrail block in .gitignore"
+        ]
+      },
+      "local_found": true
+    },
+    {
+      "profile": {
+        "name": "daily-news-agent",
+        "domain": "News \u0026 Intelligence",
+        "adm_phase": "Phase C / D",
+        "bdat_layer": "Application",
+        "target_stack": "Node.js 24 TS + Prisma",
+        "category": "news",
+        "zero_python_required": false,
+        "guardrails": [
+          "node:24.22.1"
+        ]
+      },
+      "backlog": {
+        "repo_name": "daily-news-agent",
+        "repo_path": "/Users/alicopur/.cache/zp-daily-news-agent",
+        "files": null,
+        "open_count": 0,
+        "done_count": 0
+      },
+      "guardrails": {
+        "repo_name": "daily-news-agent",
+        "python_files": 0,
+        "zero_python_ok": true,
+        "gitignore_guardrail": true,
+        "cve_scanned": true,
+        "cve_passed": true,
+        "images_total": 3,
+        "critical_count": 0,
+        "high_count": 0,
+        "kev_count": 0,
+        "blocking_count": 0
+      },
+      "local_found": true
+    },
+    {
+      "profile": {
+        "name": "dashboard-service",
+        "domain": "News \u0026 Intelligence",
+        "adm_phase": "Phase C (Dashboard UI)",
+        "bdat_layer": "Application",
+        "target_stack": "Node.js 24 TS + Vite",
+        "category": "news",
+        "zero_python_required": false,
+        "guardrails": [
+          "node:24.22.1"
+        ]
+      },
+      "backlog": {
+        "repo_name": "dashboard-service",
+        "repo_path": "/Users/alicopur/.cache/zp-dashboard-service",
+        "files": null,
+        "open_count": 0,
+        "done_count": 0
+      },
+      "guardrails": {
+        "repo_name": "dashboard-service",
+        "python_files": 0,
+        "zero_python_ok": true,
+        "gitignore_guardrail": true,
+        "cve_scanned": true,
+        "cve_passed": true,
+        "images_total": 2,
+        "critical_count": 0,
+        "high_count": 0,
+        "kev_count": 0,
+        "blocking_count": 0
+      },
+      "local_found": true
+    },
+    {
+      "profile": {
+        "name": "demo-camunda-k8s",
+        "domain": "Banking BPM",
+        "adm_phase": "Phase D (K8s Camunda)",
+        "bdat_layer": "Application + Tech",
+        "target_stack": "Java 26 + K8s",
+        "category": "fintech",
+        "zero_python_required": false,
+        "guardrails": [
+          "Pinned Images"
+        ]
+      },
+      "backlog": {
+        "repo_name": "demo-camunda-k8s",
+        "repo_path": "/Users/alicopur/.cache/zp-demo-camunda-k8s",
+        "files": null,
+        "open_count": 0,
+        "done_count": 0
+      },
+      "guardrails": {
+        "repo_name": "demo-camunda-k8s",
+        "python_files": 0,
+        "zero_python_ok": true,
+        "gitignore_guardrail": true,
+        "cve_scanned": true,
+        "cve_passed": true,
+        "images_total": 11,
+        "critical_count": 0,
+        "high_count": 27,
+        "kev_count": 0,
+        "blocking_count": 0
+      },
+      "local_found": true
+    },
+    {
+      "profile": {
+        "name": "enterprise-architecture-observer",
+        "domain": "EA Observability",
+        "adm_phase": "Preliminary / G / H (Portfolio)",
+        "bdat_layer": "B+D+A+T",
+        "target_stack": "Go 1.27 + Distroless",
+        "category": "governance",
+        "zero_python_required": true,
+        "guardrails": [
+          "CSP default-src self",
+          "ADM + BDAT Unified View"
+        ]
+      },
+      "backlog": {
+        "repo_name": "enterprise-architecture-observer",
+        "repo_path": "/Users/alicopur/.cache/zp-enterprise-architecture-observer",
+        "files": [
+          "BACKLOG.md"
+        ],
+        "open_count": 2,
+        "done_count": 4,
+        "stories": [
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed",
+            "title": "TOGAF ADM \u0026 BDAT domain catalog covering all COPUR active repositories (`internal/adm`)",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed",
+            "title": "Root `BACKLOG.md` \u0026 `TODO.md` parser (`internal/backlog`)",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed",
+            "title": "Zero-Python, `.gitignore`, and `cvedetector` live HTTP guardrail evaluator (`internal/guardrails`)",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Completed",
+            "title": "CSP-strict embedded Web Dashboard + JSON API (`internal/web`)",
+            "done": true
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Next",
+            "title": "Add optional GitHub GraphQL / REST Dependabot open-alert ingestion alongside local `cvedetector` scans",
+            "done": false
+          },
+          {
+            "source": "BACKLOG.md",
+            "section": "Next",
+            "title": "Publish signed multi-arch distroless container image to GHCR via pinned workflow",
+            "done": false
+          }
+        ]
+      },
+      "guardrails": {
+        "repo_name": "enterprise-architecture-observer",
+        "python_files": 0,
+        "zero_python_ok": true,
+        "gitignore_guardrail": true,
+        "cve_scanned": true,
+        "cve_passed": true,
+        "images_total": 2,
+        "critical_count": 0,
+        "high_count": 0,
+        "kev_count": 0,
+        "blocking_count": 0
+      },
+      "local_found": true
+    },
+    {
+      "profile": {
+        "name": "enterprise-loan-management-system",
+        "domain": "Enterprise Banking",
+        "adm_phase": "Phase C / D / E (Microservices)",
+        "bdat_layer": "B+D+A+T",
+        "target_stack": "Java + Gradle + K8s",
+        "category": "fintech",
+        "zero_python_required": false,
+        "guardrails": [
+          "node:24.22.1",
+          "envoy:v1.37.8",
+          "vault:1.20.1"
+        ]
+      },
+      "backlog": {
+        "repo_name": "enterprise-loan-management-system",
+        "repo_path": "/Users/alicopur/.cache/zp-enterprise-loan-management-system",
+        "files": null,
+        "open_count": 0,
+        "done_count": 0
+      },
+      "guardrails": {
+        "repo_name": "enterprise-loan-management-system",
+        "python_files": 16,
+        "zero_python_ok": true,
+        "gitignore_guardrail": true,
+        "cve_scanned": true,
+        "cve_passed": true,
+        "images_total": 83,
+        "critical_count": 0,
+        "high_count": 94,
+        "kev_count": 0,
+        "blocking_count": 0
+      },
+      "local_found": true
+    },
+    {
+      "profile": {
+        "name": "neo-fintechbankx-bpo-process-orchestration",
+        "domain": "Banking BPO",
+        "adm_phase": "Phase B / C (BPM)",
+        "bdat_layer": "Business + App",
+        "target_stack": "Camunda 8 + Spring + K8s",
+        "category": "fintech",
+        "zero_python_required": false,
+        "guardrails": [
+          "AWAF Reliability"
+        ]
+      },
+      "backlog": {
+        "repo_name": "neo-fintechbankx-bpo-process-orchestration",
+        "repo_path": "/Users/alicopur/.cache/zp-neo-fintechbankx-bpo-process-orchestration",
+        "files": null,
+        "open_count": 0,
+        "done_count": 0
+      },
+      "guardrails": {
+        "repo_name": "neo-fintechbankx-bpo-process-orchestration",
+        "python_files": 1,
+        "zero_python_ok": true,
+        "gitignore_guardrail": true,
+        "cve_scanned": true,
+        "cve_passed": true,
+        "images_total": 14,
+        "critical_count": 0,
+        "high_count": 27,
+        "kev_count": 0,
+        "blocking_count": 0
+      },
+      "local_found": true
+    }
+  ]
+}

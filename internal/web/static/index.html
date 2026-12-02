@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>COPUR Enterprise Architecture Observer</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>COPUR Enterprise Architecture Observer</h1>
+      <p id="subtitle">TOGAF ADM / BDAT Portfolio Governance &amp; Guardrail Status</p>
+    </div>
+    <span id="generated-badge" class="badge">Loading...</span>
+  </header>
+
+  <main class="container">
+    <section class="kpis" id="kpi-grid"></section>
+
+    <section class="panel">
+      <div class="panel-header">
+        <h2>Portfolio Architecture &amp; Guardrail Matrix</h2>
+        <select id="category-filter" aria-label="Filter by domain category">
+          <option value="all">All Categories</option>
+          <option value="ev-pnc">EV Plug&amp;Charge</option>
+          <option value="consent">Consent Governance</option>
+          <option value="fintech">FinTech / Banking</option>
+          <option value="news">News &amp; Intelligence</option>
+          <option value="governance">EA Governance</option>
+        </select>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Repository</th>
+              <th>Domain</th>
+              <th>ADM Phase</th>
+              <th>BDAT Layer</th>
+              <th>Target Stack</th>
+              <th>Zero-Python</th>
+              <th>CVE Gate</th>
+              <th>Backlog (Open/Done)</th>
+            </tr>
+          </thead>
+          <tbody id="repo-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Cross-Portfolio Strategy Narrative</h2>
+      <pre id="strategy-md" class="strategy-box">Loading strategy report...</pre>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
