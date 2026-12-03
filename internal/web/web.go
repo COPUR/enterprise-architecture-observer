@@ -27,19 +27,23 @@ type RepoSnapshot struct {
 
 // PortfolioSummary aggregates executive strategy and compliance KPIs.
 type PortfolioSummary struct {
-	GeneratedAt        string         `json:"generated_at"`
-	TotalRepos         int            `json:"total_repos"`
-	ZeroPythonRequired int            `json:"zero_python_required"`
-	ZeroPythonPassed   int            `json:"zero_python_passed"`
-	GitignorePassed    int            `json:"gitignore_passed"`
-	CVEScannedCount    int            `json:"cve_scanned_count"`
-	CVEPassedCount     int            `json:"cve_passed_count"`
-	OpenBacklogItems   int            `json:"open_backlog_items"`
-	DoneBacklogItems   int            `json:"done_backlog_items"`
-	ByCategory         map[string]int `json:"by_category"`
-	ByADMPhase         map[string]int `json:"by_adm_phase"`
-	StrategyMarkdown   string         `json:"strategy_markdown,omitempty"`
-	Repos              []RepoSnapshot `json:"repos"`
+	GeneratedAt            string         `json:"generated_at"`
+	TotalRepos             int            `json:"total_repos"`
+	ZeroPythonRequired     int            `json:"zero_python_required"`
+	ZeroPythonPassed       int            `json:"zero_python_passed"`
+	GitignorePassed        int            `json:"gitignore_passed"`
+	CVEScannedCount        int            `json:"cve_scanned_count"`
+	CVEPassedCount         int            `json:"cve_passed_count"`
+	DependabotScannedCount int            `json:"dependabot_scanned_count,omitempty"`
+	DependabotOpenAlerts   int            `json:"dependabot_open_alerts,omitempty"`
+	DependabotCritical     int            `json:"dependabot_critical,omitempty"`
+	DependabotHigh         int            `json:"dependabot_high,omitempty"`
+	OpenBacklogItems       int            `json:"open_backlog_items"`
+	DoneBacklogItems       int            `json:"done_backlog_items"`
+	ByCategory             map[string]int `json:"by_category"`
+	ByADMPhase             map[string]int `json:"by_adm_phase"`
+	StrategyMarkdown       string         `json:"strategy_markdown,omitempty"`
+	Repos                  []RepoSnapshot `json:"repos"`
 }
 
 // State holds the thread-safe active portfolio snapshot served by HTTP handlers.
@@ -112,11 +116,15 @@ func Handler(state *State) (http.Handler, error) {
 			rows = append(rows, r.Guardrails)
 		}
 		writeJSON(w, http.StatusOK, map[string]any{
-			"zero_python_required": snap.ZeroPythonRequired,
-			"zero_python_passed":   snap.ZeroPythonPassed,
-			"gitignore_passed":     snap.GitignorePassed,
-			"cve_passed":           snap.CVEPassedCount,
-			"reports":              rows,
+			"zero_python_required":   snap.ZeroPythonRequired,
+			"zero_python_passed":     snap.ZeroPythonPassed,
+			"gitignore_passed":       snap.GitignorePassed,
+			"cve_passed":             snap.CVEPassedCount,
+			"dependabot_scanned":     snap.DependabotScannedCount,
+			"dependabot_open_alerts": snap.DependabotOpenAlerts,
+			"dependabot_critical":    snap.DependabotCritical,
+			"dependabot_high":        snap.DependabotHigh,
+			"reports":                rows,
 		})
 	})
 	mux.HandleFunc("GET /api/v1/strategy", func(w http.ResponseWriter, _ *http.Request) {

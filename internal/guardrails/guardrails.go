@@ -1,8 +1,10 @@
-// Package guardrails evaluates Zero-Python compliance, artifact .gitignore blocks, and live cvedetector status.
+// Package guardrails evaluates Zero-Python compliance, artifact .gitignore blocks, live cvedetector status,
+// and optional GitHub Dependabot open vulnerability alerts.
 package guardrails
 
 import (
 	"bytes"
+	"context"
 	"encoding/json"
 	"io/fs"
 	"net/http"
@@ -14,20 +16,29 @@ import (
 
 const gitignoreMarker = "# >>> COMPILE & RUNTIME ARTIFACTS GUARDRAILS >>>"
 
+// Options configures optional remote security telemetry checked alongside local repository guardrails.
+type Options struct {
+	CVEAPI     string
+	HTTPClient *http.Client
+	Dependabot DependabotConfig
+	Context    context.Context
+}
+
 // Report summarizes security and engineering guardrail checks for one repository.
 type Report struct {
-	RepoName           string   `json:"repo_name"`
-	PythonFiles        int      `json:"python_files"`
-	ZeroPythonOK       bool     `json:"zero_python_ok"`
-	GitignoreGuardrail bool     `json:"gitignore_guardrail"`
-	CVEScanned         bool     `json:"cve_scanned"`
-	CVEPassed          bool     `json:"cve_passed"`
-	ImagesTotal        int      `json:"images_total"`
-	CriticalCount      int      `json:"critical_count"`
-	HighCount          int      `json:"high_count"`
-	KEVCount           int      `json:"kev_count"`
-	BlockingCount      int      `json:"blocking_count"`
-	Notes              []string `json:"notes,omitempty"`
+	RepoName           string             `json:"repo_name"`
+	PythonFiles        int                `json:"python_files"`
+	ZeroPythonOK       bool               `json:"zero_python_ok"`
+	GitignoreGuardrail bool               `json:"gitignore_guardrail"`
+	CVEScanned         bool               `json:"cve_scanned"`
+	CVEPassed          bool               `json:"cve_passed"`
+	ImagesTotal        int                `json:"images_total"`
+	CriticalCount      int                `json:"critical_count"`
+	HighCount          int                `json:"high_count"`
+	KEVCount           int                `json:"kev_count"`
+	BlockingCount      int                `json:"blocking_count"`
+	Dependabot         *DependabotSummary `json:"dependabot,omitempty"`
+	Notes              []string           `json:"notes,omitempty"`
 }
 
 type cveAPIResponse struct {
@@ -43,6 +54,14 @@ type cveAPIResponse struct {
 
 // Check evaluates local hygiene and optionally calls the cvedetector HTTP API.
 func Check(repoName, repoPath string, zeroPythonReq bool, cveAPI string, client *http.Client) Report {
+	return CheckWithOptions(repoName, repoPath, zeroPythonReq, Options{
+		CVEAPI:     cveAPI,
+		HTTPClient: client,
+	})
+}
+
+// CheckWithOptions evaluates local hygiene, optional cvedetector scans, and optional GitHub Dependabot open alerts.
+func CheckWithOptions(repoName, repoPath string, zeroPythonReq bool, opts Options) Report {
 	rep := Report{RepoName: repoName, CVEPassed: true}
 
 	if gi, err := os.ReadFile(filepath.Join(repoPath, ".gitignore")); err == nil {
@@ -67,15 +86,15 @@ func Check(repoName, repoPath string, zeroPythonReq bool, cveAPI string, client 
 	})
 	rep.ZeroPythonOK = !zeroPythonReq || rep.PythonFiles == 0
 
-	if cveAPI != "" && client != nil {
+	if opts.CVEAPI != "" && opts.HTTPClient != nil {
 		payload, _ := json.Marshal(map[string]any{
 			"repo_path": repoPath,
 			"fail_on":   []string{"CRITICAL", "KEV"},
 		})
-		req, err := http.NewRequest(http.MethodPost, strings.TrimRight(cveAPI, "/")+"/api/v1/scan", bytes.NewReader(payload))
+		req, err := http.NewRequest(http.MethodPost, strings.TrimRight(opts.CVEAPI, "/")+"/api/v1/scan", bytes.NewReader(payload))
 		if err == nil {
 			req.Header.Set("Content-Type", "application/json")
-			resp, err := client.Do(req)
+			resp, err := opts.HTTPClient.Do(req)
 			if err == nil {
 				defer resp.Body.Close()
 				var parsed cveAPIResponse
@@ -100,10 +119,29 @@ func Check(repoName, repoPath string, zeroPythonReq bool, cveAPI string, client 
 	if rep.CVEScanned && !rep.CVEPassed {
 		rep.Notes = append(rep.Notes, "Blocking CRITICAL/KEV container CVEs detected")
 	}
+	if opts.Dependabot.Enabled() {
+		AttachDependabot(&rep, FetchDependabotAlerts(opts.Context, repoName, opts.Dependabot, opts.HTTPClient))
+	}
 	return rep
 }
 
-// NewHTTPClient returns a bounded timeout HTTP client for cvedetector scans.
+// AttachDependabot merges a GitHub Dependabot alert summary into a repository guardrail report.
+func AttachDependabot(rep *Report, summary DependabotSummary) {
+	if rep == nil {
+		return
+	}
+	cp := summary
+	rep.Dependabot = &cp
+	if summary.Error != "" {
+		rep.Notes = append(rep.Notes, "Dependabot ingestion error: "+summary.Error)
+		return
+	}
+	if summary.Checked && summary.Critical > 0 {
+		rep.Notes = append(rep.Notes, "Open CRITICAL GitHub Dependabot alerts detected")
+	}
+}
+
+// NewHTTPClient returns a bounded timeout HTTP client for cvedetector and GitHub API calls.
 func NewHTTPClient() *http.Client {
 	return &http.Client{Timeout: 30 * time.Second}
 }

@@ -19,10 +19,14 @@
   function renderKPIs(data) {
     var grid = document.getElementById("kpi-grid");
     grid.replaceChildren();
+    var depValue = (data.dependabot_scanned_count || 0) > 0
+      ? String(data.dependabot_open_alerts || 0) + " (" + String(data.dependabot_critical || 0) + " CRIT)"
+      : "N/A";
     var items = [
       ["Total Tracked Repos", String(data.total_repos || 0)],
       ["Zero-Python Conformance", String(data.zero_python_passed || 0) + " / " + String(data.zero_python_required || 0)],
       ["CVE Gate Passed", String(data.cve_passed_count || 0) + " / " + String(data.total_repos || 0)],
+      ["Dependabot Open Alerts", depValue],
       ["Gitignore Guardrails", String(data.gitignore_passed || 0) + " / " + String(data.total_repos || 0)],
       ["Backlog Tasks (Open)", String(data.open_backlog_items || 0)],
       ["Backlog Tasks (Done)", String(data.done_backlog_items || 0)]
@@ -68,6 +72,20 @@
       var cveLabel = g.cve_scanned ? (g.cve_passed ? "PASS (0 CRIT/KEV)" : "FAIL (" + String(g.blocking_count || 0) + ")") : "NOT SCANNED";
       cveTd.appendChild(badgeSpan(cveLabel, !g.cve_scanned || Boolean(g.cve_passed)));
       tr.appendChild(cveTd);
+
+      var depTd = document.createElement("td");
+      var dep = g.dependabot;
+      var depLabel = "NOT CHECKED";
+      var depOk = true;
+      if (dep && dep.error) {
+        depLabel = "ERROR";
+        depOk = false;
+      } else if (dep && dep.checked) {
+        depLabel = String(dep.open_total || 0) + " open (" + String(dep.critical || 0) + " CRIT, " + String(dep.high || 0) + " HIGH)";
+        depOk = (dep.critical || 0) === 0;
+      }
+      depTd.appendChild(badgeSpan(depLabel, depOk));
+      tr.appendChild(depTd);
 
       tr.appendChild(textCell(String(b.open_count || 0) + " / " + String(b.done_count || 0)));
       tbody.appendChild(tr);
